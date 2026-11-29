@@ -1,0 +1,4610 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Thiệp Mời Tết – Top 100 Fall 2026</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="preload" as="image" href="logo-th.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&family=Playfair+Display:wght@600;700;800;900&display=swap"
+    rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <script src="gsap_min.js"></script>
+  <style>
+    :root {
+      --lac: #6a0a14;
+      --red: #7d0c18;
+      --red2: #a3121f;
+      --gold: #d4af37;
+      --gold2: #f3d675;
+      --ivory: #fff4da;
+      --pink: #f3d675;
+      --mai: #f7c948
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0
+    }
+
+    html,
+    body {
+      height: 100%;
+      touch-action: pan-x pan-y;
+      -webkit-text-size-adjust: 100%
+    }
+
+    body {
+      background: #570811;
+      color: var(--ivory);
+      font-family: 'Montserrat', sans-serif;
+      overflow: hidden;
+      user-select: none;
+      -webkit-touch-callout: none
+    }
+
+    img {
+      -webkit-user-drag: none;
+      user-select: none
+    }
+
+    .hidden {
+      display: none !important
+    }
+
+    .hv {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 700;
+      font-variant-numeric: lining-nums;
+      font-feature-settings: "lnum" 1
+    }
+
+    .script {
+      font-family: 'Great Vibes', cursive;
+      font-weight: 400
+    }
+
+    .gt {
+      background: linear-gradient(120deg, #fff4da 0%, #f3d675 28%, #d4af37 50%, #aa7c11 74%, #fff4da 100%);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: sh 5s linear infinite
+    }
+
+    @keyframes sh {
+      to {
+        background-position: 200% 0
+      }
+    }
+
+    .fx {
+      position: fixed;
+      inset: 0
+    }
+
+    /* TAP */
+    #tap {
+      z-index: 200;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      cursor: pointer;
+      background: radial-gradient(ellipse at 50% 45%, #b5131e 0%, #6a0a14 60%, #570811 100%);
+      transition: opacity .6s
+    }
+
+    #tap.out {
+      opacity: 0;
+      pointer-events: none
+    }
+
+    #tap b {
+      display: block;
+      font: 500 clamp(1.05rem, 6.2vw, 3rem)/1.4 'Montserrat', sans-serif;
+      letter-spacing: clamp(.08em, 1.7vw, .35em);
+      white-space: nowrap;
+      text-transform: uppercase;
+      padding: 0 1.5rem;
+      color: var(--gold2);
+      animation: tp 2s ease-in-out infinite
+    }
+
+    #tap i {
+      display: block;
+      margin-top: .8rem;
+      font: normal 1.6rem 'Great Vibes', cursive;
+      color: var(--pink);
+      letter-spacing: .04em
+    }
+
+    @keyframes tp {
+      50% {
+        opacity: .4
+      }
+    }
+
+    .ci-exit {
+      opacity: 0;
+      filter: blur(14px);
+      transform: scale(1.04)
+    }
+
+    /* PHOTO INTRO — bố cục mới: 3 tấm vòm xoè quạt */
+    .show {
+      opacity: 1 !important;
+      transform: none !important
+    }
+
+    .flash {
+      position: absolute;
+      inset: 0;
+      z-index: 40;
+      pointer-events: none;
+      opacity: 0;
+      background: radial-gradient(circle, rgba(253, 236, 178, .95), rgba(212, 175, 55, .5) 35%, transparent 70%)
+    }
+
+    .flash.act {
+      animation: fl .85s ease forwards
+    }
+
+    @keyframes fl {
+      0% {
+        opacity: 0;
+        transform: scale(.5)
+      }
+
+      35% {
+        opacity: .9;
+        transform: scale(1.25)
+      }
+
+      100% {
+        opacity: 0;
+        transform: scale(2.3)
+      }
+    }
+
+    /* CHUYỂN CẢNH: 3 ảnh gom về giữa, hoà cảnh êm sang bao lì xì (chỉ dùng opacity/transform cho mượt) */
+    .liw {
+      display: flex;
+      justify-content: center;
+      flex: none
+    }
+
+    #cover.arrive .cv-h,
+    #cover.arrive .liw,
+    #cover.arrive .hint {
+      animation: cvin 1.5s cubic-bezier(.2, .7, .2, 1) backwards
+    }
+
+    @keyframes cvin {
+      from {
+        opacity: 0;
+        transform: translateY(26px) scale(.95)
+      }
+
+      to {
+        opacity: 1;
+        transform: none
+      }
+    }
+
+
+    /* ===== NỘI DUNG THIỆP — khung chữ nhật, viền góc vàng (theo thiệp Top 100) ===== */
+    .ctl {
+      border-radius: 10px
+    }
+
+    #dots i {
+      width: 4px;
+      height: 4px;
+      border-radius: 0;
+      transform: rotate(45deg);
+      background: rgba(243, 214, 117, .3)
+    }
+
+    #dots i.a {
+      width: 8px;
+      height: 8px;
+      background: var(--gold2);
+      border-radius: 0
+    }
+
+    .fr {
+      position: relative;
+      border-radius: 10px;
+      padding: 5px;
+      background: linear-gradient(145deg, #fff4da 0%, #d4af37 35%, #aa7c11 65%, #d4af37 100%);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, .6), 0 0 25px rgba(212, 175, 55, .22)
+    }
+
+    .fr:before,
+    .fr:after {
+      content: "";
+      position: absolute;
+      width: 22px;
+      height: 22px;
+      border: 2px solid var(--gold2);
+      pointer-events: none
+    }
+
+    .fr:before {
+      left: -8px;
+      top: -8px;
+      border-right: 0;
+      border-bottom: 0;
+      border-top-left-radius: 6px
+    }
+
+    .fr:after {
+      right: -8px;
+      bottom: -8px;
+      border-left: 0;
+      border-top: 0;
+      border-bottom-right-radius: 6px
+    }
+
+    .fr .in {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 7px;
+      overflow: hidden;
+      background: linear-gradient(160deg, #7d0c18, #6a0a14);
+      border: 2px solid #7a0b16
+    }
+
+    .fr .in img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block
+    }
+
+    .fr .cap {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 26px 8px 10px;
+      font: 600 .62rem 'Montserrat';
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--gold2);
+      background: linear-gradient(transparent, rgba(74, 6, 13, .88))
+    }
+
+    .plaque {
+      position: relative;
+      margin: 22px auto 0;
+      padding: 16px 34px 14px;
+      border: 1px solid var(--gold);
+      background: linear-gradient(180deg, rgba(243, 214, 117, .12), rgba(74, 6, 13, .25));
+      box-shadow: 0 0 0 4px rgba(212, 175, 55, .1), 0 0 34px rgba(212, 175, 55, .15)
+    }
+
+    .plaque:before,
+    .plaque:after {
+      content: "";
+      position: absolute;
+      width: 16px;
+      height: 16px;
+      border: 2px solid var(--gold2)
+    }
+
+    .plaque:before {
+      left: -6px;
+      top: -6px;
+      border-right: 0;
+      border-bottom: 0
+    }
+
+    .plaque:after {
+      right: -6px;
+      bottom: -6px;
+      border-left: 0;
+      border-top: 0
+    }
+
+    .plaque small {
+      display: block;
+      font: 600 .58rem 'Montserrat';
+      letter-spacing: .42em;
+      color: var(--pink);
+      margin-bottom: 4px
+    }
+
+    .plaque b {
+      display: block;
+      font-size: clamp(1.5rem, 7vw, 2.1rem);
+      letter-spacing: .14em;
+      line-height: 1.1
+    }
+
+    .gbox {
+      position: relative;
+      margin: 18px auto;
+      padding: 26px 30px;
+      min-width: min(78vw, 340px);
+      max-width: 100%;
+      border: 1px solid rgba(212, 175, 55, .55);
+      border-radius: 14px;
+      background: linear-gradient(135deg, rgba(212, 175, 55, .12), rgba(255, 255, 255, .02) 55%, transparent);
+      box-shadow: 0 0 38px rgba(212, 175, 55, .16)
+    }
+
+    .gbox h3 {
+      font-size: clamp(2.3rem, 11.5vw, 3.8rem);
+      line-height: 1.15;
+      color: var(--gold2);
+      word-break: break-word;
+      text-shadow: 0 0 22px rgba(212, 175, 55, .45)
+    }
+
+    .pf {
+      width: 170px;
+      aspect-ratio: 3/4;
+      margin: 18px auto 22px
+    }
+
+    .tag {
+      position: absolute;
+      left: 50%;
+      bottom: -13px;
+      transform: translateX(-50%);
+      z-index: 2;
+      white-space: nowrap;
+      padding: 5px 16px;
+      font: 700 .58rem 'Montserrat';
+      letter-spacing: .3em;
+      color: #5a0610;
+      background: linear-gradient(90deg, #d4af37, #fdecb2, #d4af37);
+      border: 1px solid #7a5409;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, .45)
+    }
+
+    .gl .fr {
+      aspect-ratio: 3/4.1;
+      width: 100%
+    }
+
+    .gl {
+      text-align: center
+    }
+
+    .cd div {
+      aspect-ratio: auto;
+      border-radius: 10px;
+      padding: 13px 0 10px;
+      box-shadow: inset 0 0 0 1px rgba(212, 175, 55, .12);
+      background: rgba(74, 6, 13, .45)
+    }
+
+    .cal {
+      border-radius: 10px
+    }
+
+
+    /* ===== CINEMATIC INTRO (giống thiệp cũ): 3 ảnh 16:9 -> chữ chương -> con dấu bay vào phong bì ===== */
+    #pi,
+    #ch {
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(ellipse at 50% 32%, #b5131e 0%, #8a0e19 48%, #570811 80%, #3a050b 100%);
+      transition: opacity 1.2s cubic-bezier(.45, 0, .55, 1), transform 1.2s cubic-bezier(.45, 0, .55, 1), filter 1.2s cubic-bezier(.45, 0, .55, 1)
+    }
+
+    #pi {
+      z-index: 110
+    }
+
+    #ch {
+      z-index: 100
+    }
+
+    .ci-lines {
+      position: absolute;
+      inset: 0;
+      pointer-events: none
+    }
+
+    .ci-lines span {
+      position: absolute;
+      bottom: -10%;
+      width: 1px;
+      height: 40%;
+      background: linear-gradient(to top, rgba(212, 175, 55, .65), rgba(243, 214, 117, .3), transparent);
+      opacity: 0;
+      animation: ciLineRise 4.5s ease-in infinite
+    }
+
+    @keyframes ciLineRise {
+      0% {
+        opacity: 0;
+        transform: translateY(0) scaleY(.6)
+      }
+
+      15% {
+        opacity: .9
+      }
+
+      80% {
+        opacity: .15
+      }
+
+      100% {
+        opacity: 0;
+        transform: translateY(-70vh) scaleY(1.3)
+      }
+    }
+
+    .ci-particles {
+      position: absolute;
+      inset: 0;
+      pointer-events: none
+    }
+
+    .ci-particles span {
+      position: absolute;
+      width: 3px;
+      height: 3px;
+      border-radius: 50%;
+      background: #F3D675;
+      box-shadow: 0 0 6px 1px rgba(243, 214, 117, .8);
+      opacity: 0;
+      animation: ciParticleFloat 5s ease-in-out infinite
+    }
+
+    @keyframes ciParticleFloat {
+
+      0%,
+      100% {
+        opacity: 0;
+        transform: translateY(0)
+      }
+
+      10% {
+        opacity: .9
+      }
+
+      90% {
+        opacity: .3
+      }
+
+      100% {
+        transform: translateY(-120px)
+      }
+    }
+
+    .ci-frame {
+      position: absolute;
+      width: clamp(260px, 82vw, 620px);
+      aspect-ratio: 16/9;
+      border-radius: 18px;
+      padding: 5px;
+      z-index: 1;
+      pointer-events: none;
+      background: linear-gradient(145deg, #fff4da 0%, #f3d675 35%, #d4af37 65%, #f3d675 100%);
+      box-shadow: 0 30px 90px rgba(0, 0, 0, .85), 0 0 80px rgba(212, 175, 55, .28);
+      opacity: 0;
+      transform: scale(1.35) translateZ(0);
+      filter: blur(6px);
+      transition: opacity 1.4s ease, transform 1.6s cubic-bezier(.22, 1, .36, 1), filter 1.4s ease
+    }
+
+    .ci-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 14px;
+      display: block;
+      box-shadow: inset 0 0 60px 10px rgba(0, 0, 0, .5);
+      background: linear-gradient(160deg, #7d0c18, #6a0a14)
+    }
+
+    .ci-frame.ci-active {
+      opacity: 1;
+      transform: scale(1) translateZ(0);
+      filter: blur(0)
+    }
+
+    .ci-frame.ci-leaving {
+      opacity: 0;
+      transform: scale(.82) translateZ(0);
+      filter: blur(10px);
+      transition: opacity .9s ease, transform .9s cubic-bezier(.7, 0, .84, 0)
+    }
+
+    .ci-frame.ci-trio {
+      --tw: clamp(230px, min(72vw, 46vh), 460px);
+      --th: calc(var(--tw)*9/16);
+      --tg: max(16px, calc(var(--th)*.24));
+      --to: calc(var(--th) + var(--tg));
+      width: var(--tw);
+      padding: 4px;
+      border-radius: 12px;
+      opacity: 1;
+      filter: blur(0);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, .75), 0 0 22px rgba(212, 175, 55, .2);
+      transition: opacity 1.2s ease, transform 1.4s cubic-bezier(.22, 1, .36, 1), filter 1.2s ease, box-shadow 1.2s ease
+    }
+
+    .ci-frame.ci-trio img {
+      border-radius: 8px
+    }
+
+    #f1.ci-trio {
+      transform: translateY(calc(-1*var(--to))) scale(1)
+    }
+
+    #f2.ci-trio {
+      transform: translateY(0) scale(1)
+    }
+
+    #f3.ci-trio {
+      transform: translateY(var(--to)) scale(1)
+    }
+
+    /* camera zoom vào phong bì + đóng dấu */
+    #cover.zoom .cv-h,
+    #cover.zoom .hint {
+      opacity: 0
+    }
+
+    #li.locked,
+    #li.locked *,
+    #li.pre,
+    #li.pre * {
+      pointer-events: none !important
+    }
+
+    #cover:not(.ready) .liw {
+      pointer-events: none
+    }
+
+    #cover:not(.ready) .hint {
+      visibility: hidden
+    }
+
+    #li.still {
+      animation: none
+    }
+
+    #li.pre .seal {
+      opacity: 0;
+      animation: none;
+      transform: scale(.4)
+    }
+
+    .li .seal.impact {
+      animation: simp .75s ease-out
+    }
+
+    @keyframes simp {
+      0% {
+        transform: scale(1.28);
+        filter: brightness(1.35) drop-shadow(0 0 14px #ffe9a8)
+      }
+
+      100% {
+        transform: scale(1);
+        filter: brightness(1) drop-shadow(0 3px 5px rgba(0, 0, 0, .5))
+      }
+    }
+
+    /* DECO */
+    #deco {
+      z-index: 60;
+      pointer-events: none;
+      overflow: hidden
+    }
+
+    #petals {
+      position: absolute;
+      inset: 0
+    }
+
+    .ln {
+      position: absolute;
+      top: 0;
+      width: 44px;
+      transform-origin: 50% 0;
+      animation: sw 4.5s ease-in-out infinite
+    }
+
+    .ln:before {
+      content: "";
+      display: block;
+      width: 1px;
+      height: var(--h);
+      margin: 0 auto;
+      background: var(--gold)
+    }
+
+    .ln span {
+      display: block;
+      width: 44px;
+      height: 52px;
+      border-radius: 50%/45%;
+      background: radial-gradient(circle at 35% 30%, #ff5a5a, #b3121f 55%, #b5131e);
+      border-top: 5px solid var(--gold);
+      border-bottom: 5px solid var(--gold);
+      box-shadow: 0 0 22px rgba(255, 80, 60, .55)
+    }
+
+    .ln:after {
+      content: "";
+      display: block;
+      width: 2px;
+      height: 20px;
+      margin: 0 auto;
+      background: linear-gradient(var(--gold), transparent)
+    }
+
+    @keyframes sw {
+
+      0%,
+      100% {
+        transform: rotate(-5deg)
+      }
+
+      50% {
+        transform: rotate(5deg)
+      }
+    }
+
+    /* LÌ XÌ COVER */
+    #cover {
+      z-index: 30;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      background: radial-gradient(ellipse at 50% 35%, #7d0c18 0%, #7a0b16 55%, #570811 100%);
+      transition: opacity .9s
+    }
+
+    #cover.out {
+      opacity: 0;
+      pointer-events: none
+    }
+
+    .cv-h {
+      text-align: center;
+      margin-top: 34px
+    }
+
+    .cv-h img {
+      height: 54px;
+      width: auto;
+      margin-bottom: 10px
+    }
+
+    .cv-h .script {
+      font-size: clamp(2rem, 9vw, 3rem);
+      color: var(--gold2)
+    }
+
+    .cv-h h1 {
+      font-size: clamp(1rem, 4.6vw, 1.45rem);
+      letter-spacing: .1em;
+      line-height: 1.3;
+      margin-top: 4px
+    }
+
+    .cv-h p {
+      font: 600 .72rem 'Montserrat';
+      letter-spacing: .38em;
+      color: var(--pink);
+      margin-top: 8px
+    }
+
+    .hint {
+      font: 600 .68rem 'Montserrat';
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--gold2);
+      border: 1px solid rgba(212, 175, 55, .4);
+      background: rgba(74, 6, 13, .6);
+      padding: 10px 20px;
+      border-radius: 99px;
+      animation: tp 2s infinite
+    }
+
+    /* CARD — cuộn từng trang (scroll-snap) */
+    #card {
+      z-index: 40;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 1s;
+      background: var(--lac)
+    }
+
+    #card.on {
+      opacity: 1;
+      pointer-events: auto
+    }
+
+    #card:before {
+      content: "";
+      position: absolute;
+      inset: 10px;
+      border: 1px solid rgba(212, 175, 55, .55);
+      outline: 1px solid rgba(212, 175, 55, .25);
+      outline-offset: 4px;
+      border-radius: 6px;
+      z-index: 5;
+      pointer-events: none
+    }
+
+    #scroll {
+      height: 100%;
+      overflow-y: auto;
+      scroll-snap-type: y mandatory;
+      scrollbar-width: none;
+      background: radial-gradient(ellipse at 50% 0%, #8c0f1c 0%, #6a0a14 45%, #6a0a14 100%)
+    }
+
+    #scroll::-webkit-scrollbar {
+      display: none
+    }
+
+    .pg {
+      min-height: 100dvh;
+      scroll-snap-align: start;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 64px 28px;
+      position: relative
+    }
+
+    .rv {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity 1s var(--d, 0s), transform 1s var(--d, 0s)
+    }
+
+    .pg.in .rv {
+      opacity: 1;
+      transform: none
+    }
+
+    .eb {
+      font: 600 .7rem 'Montserrat';
+      letter-spacing: .36em;
+      text-transform: uppercase;
+      color: var(--gold2)
+    }
+
+    .orn {
+      width: 120px;
+      height: 1px;
+      margin: 14px auto;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      position: relative
+    }
+
+    .orn:after {
+      content: "✦";
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -52%);
+      color: var(--gold2);
+      font-size: .7rem;
+      background: #5a0610;
+      padding: 0 8px
+    }
+
+    .p1 img {
+      height: 60px;
+      margin-bottom: 14px
+    }
+
+    .p1 .script {
+      font-size: clamp(2.4rem, 11vw, 3.8rem);
+      color: var(--gold2);
+      line-height: 1
+    }
+
+    .p1 h2 {
+      font-size: clamp(1.35rem, 6.4vw, 2.2rem);
+      line-height: 1.25;
+      letter-spacing: .07em;
+      margin: 10px 0 4px
+    }
+
+    .p1 .fall {
+      font: 600 .8rem 'Montserrat';
+      letter-spacing: .42em;
+      color: var(--pink)
+    }
+
+    .ring {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      margin: 20px auto 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--gold);
+      box-shadow: 0 0 0 6px rgba(212, 175, 55, .12), inset 0 0 30px rgba(212, 175, 55, .2);
+      background: radial-gradient(circle, rgba(243, 214, 117, .18), transparent 70%)
+    }
+
+    .ring span {
+      font: 900 2.5rem 'Cinzel', serif
+    }
+
+    .ring small {
+      display: block;
+      font: 600 .55rem 'Montserrat';
+      letter-spacing: .3em;
+      color: var(--pink)
+    }
+
+    .plq {
+      margin: 18px 0;
+      padding: 28px 30px;
+      min-width: min(78vw, 340px);
+      max-width: 100%;
+      border: 1px solid var(--gold);
+      border-radius: 999px 999px 18px 18px;
+      background: linear-gradient(180deg, rgba(243, 214, 117, .14), rgba(74, 6, 13, .25));
+      box-shadow: 0 0 40px rgba(212, 175, 55, .18)
+    }
+
+    .plq h3 {
+      font-size: clamp(2.4rem, 12vw, 4rem);
+      line-height: 1.15;
+      color: var(--gold2);
+      word-break: break-word;
+      text-shadow: 0 0 24px rgba(212, 175, 55, .5)
+    }
+
+    .sub {
+      font: italic 600 1.1rem/1.5 'Cormorant Garamond';
+      color: rgba(253, 236, 178, .8);
+      max-width: 300px
+    }
+
+    .arch {
+      width: 168px;
+      height: 210px;
+      border-radius: 999px 999px 14px 14px;
+      padding: 5px;
+      margin: 16px auto 14px;
+      background: linear-gradient(160deg, #f3d675, #aa7c11, #f3d675);
+      box-shadow: 0 12px 34px rgba(0, 0, 0, .5);
+      position: relative
+    }
+
+    .arch img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 999px 999px 10px 10px;
+      border: 2px solid #7a0b16;
+      display: block
+    }
+
+    .arch i {
+      position: absolute;
+      right: -6px;
+      bottom: 18px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--gold);
+      color: #5a0610;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid #7a0b16
+    }
+
+    .nm {
+      font-size: clamp(1.5rem, 7vw, 2.2rem);
+      letter-spacing: .08em
+    }
+
+    .mj {
+      font: 600 1rem 'Cormorant Garamond';
+      color: var(--gold2);
+      margin: 4px 0 12px;
+      letter-spacing: .1em
+    }
+
+    .bd {
+      display: block;
+      font: 600 .74rem/1.4 'Montserrat';
+      color: #ffd9a8;
+      padding: 7px 14px;
+      margin: 6px auto;
+      max-width: 310px;
+      border-top: 1px solid rgba(212, 175, 55, .35);
+      border-bottom: 1px solid rgba(212, 175, 55, .35);
+      background: linear-gradient(90deg, transparent, rgba(212, 175, 55, .1), transparent)
+    }
+
+    .gal {
+      display: flex;
+      gap: 16px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      width: 100vw;
+      padding: 8px 14vw 20px;
+      scrollbar-width: none
+    }
+
+    .gal::-webkit-scrollbar {
+      display: none
+    }
+
+    .gl {
+      flex: 0 0 66vw;
+      max-width: 270px;
+      scroll-snap-align: center;
+      text-align: center
+    }
+
+    .gl .arch {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 3/4.1;
+      margin: 0
+    }
+
+    .gl .arch div {
+      width: 100%;
+      height: 100%;
+      border-radius: 999px 999px 10px 10px;
+      overflow: hidden;
+      border: 2px solid #7a0b16;
+      background: radial-gradient(circle at 50% 35%, #a3121f, #7a0b16)
+    }
+
+    .gl .arch img {
+      border: 0;
+      border-radius: 0
+    }
+
+    .gl p {
+      font: 600 .72rem 'Montserrat';
+      letter-spacing: .14em;
+      margin-top: 12px;
+      color: var(--gold2);
+      text-transform: uppercase
+    }
+
+    .sw {
+      font: 600 .62rem 'Montserrat';
+      letter-spacing: .3em;
+      color: var(--pink);
+      margin-top: 2px;
+      opacity: .8
+    }
+
+    .cal {
+      width: 150px;
+      border-radius: 12px;
+      overflow: hidden;
+      margin: 6px auto 16px;
+      background: #fff4da;
+      color: #5a0610;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, .5);
+      border: 2px solid var(--gold)
+    }
+
+    .cal b {
+      display: block;
+      background: linear-gradient(90deg, #a3121f, #d11a2c, #a3121f);
+      color: var(--gold2);
+      font: 700 .72rem 'Montserrat';
+      letter-spacing: .3em;
+      padding: 7px;
+      text-transform: uppercase
+    }
+
+    .cal strong {
+      display: block;
+      font: 900 3.8rem/1 'Cinzel', serif;
+      padding: 10px 0 2px
+    }
+
+    .cal small {
+      display: block;
+      font: 700 .72rem 'Montserrat';
+      letter-spacing: .3em;
+      padding-bottom: 10px;
+      text-transform: uppercase
+    }
+
+    .tm {
+      font: 700 1.5rem 'Playfair Display', serif;
+      color: var(--gold2)
+    }
+
+    .tm em {
+      font: italic 600 1.1rem 'Cormorant Garamond';
+      color: var(--ivory);
+      margin-left: 6px
+    }
+
+    .cd {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin: 14px auto 4px;
+      max-width: 330px;
+      width: 100%
+    }
+
+    .cd div {
+      aspect-ratio: 1;
+      border-radius: 50%;
+      border: 1px solid var(--gold);
+      box-shadow: inset 0 0 0 4px #5a0610, inset 0 0 0 5px rgba(212, 175, 55, .5);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: rgba(74, 6, 13, .35)
+    }
+
+    .cd span {
+      font: 700 1.5rem 'Cinzel', serif;
+      color: var(--gold2)
+    }
+
+    .cd small {
+      font: 600 .55rem 'Montserrat';
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--pink)
+    }
+
+    .vn {
+      font: 700 1.2rem 'Playfair Display', serif;
+      margin-top: 6px;
+      letter-spacing: .06em
+    }
+
+    .ad {
+      font: 400 .8rem/1.6 'Montserrat';
+      color: rgba(253, 236, 178, .75);
+      max-width: 290px;
+      margin: 6px auto 14px
+    }
+
+    .btn {
+      display: inline-flex;
+      gap: 8px;
+      align-items: center;
+      padding: 13px 28px;
+      border-radius: 99px;
+      background: linear-gradient(90deg, #d4af37, #fdecb2, #d4af37);
+      color: #5a0610;
+      font: 700 .75rem 'Montserrat';
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      text-decoration: none;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, .45)
+    }
+
+    .end {
+      margin-top: 26px
+    }
+
+    .end .script {
+      font-size: 2.2rem;
+      color: var(--gold2)
+    }
+
+    .end p {
+      font: 600 .62rem 'Montserrat';
+      letter-spacing: .3em;
+      color: var(--pink);
+      margin-top: 4px
+    }
+
+    .ctl {
+      position: absolute;
+      top: 22px;
+      z-index: 9;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid var(--gold);
+      background: rgba(74, 6, 13, .7);
+      color: var(--gold2);
+      cursor: pointer;
+      font-size: 1rem
+    }
+
+    #dots {
+      position: absolute;
+      right: 20px;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 9;
+      display: flex;
+      flex-direction: column;
+      gap: 9px
+    }
+
+    #dots i {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: rgba(243, 214, 117, .3);
+      transition: all .4s
+    }
+
+    #dots i.a {
+      background: var(--gold2);
+      height: 18px;
+      border-radius: 4px
+    }
+
+    /* ===== INTRO LOGO (giữ nguyên từ file gốc) ===== */
+    .ci-flash {
+      position: absolute;
+      inset: 0;
+      z-index: 40;
+      pointer-events: none;
+      opacity: 0;
+      background: radial-gradient(circle at 50% 50%, rgba(253, 236, 178, 0.95) 0%, rgba(212, 175, 55, 0.5) 35%, transparent 70%);
+    }
+
+    .ci-flash.ci-flash-active {
+      animation: ciFlashPulse 0.85s ease forwards;
+    }
+
+    @keyframes ciFlashPulse {
+      0% {
+        opacity: 0;
+        transform: scale(0.5);
+      }
+
+      35% {
+        opacity: 0.9;
+        transform: scale(1.25);
+      }
+
+      100% {
+        opacity: 0;
+        transform: scale(2.3);
+      }
+    }
+
+    /* Hào quang xoay nhẹ phía sau - tạo chiều sâu 3D sang trọng, thay cho lưới ô vuông cũ */
+    .ci-halo {
+      position: absolute;
+      width: min(115vmin, 780px);
+      height: min(115vmin, 780px);
+      border-radius: 50%;
+      background: conic-gradient(from 0deg,
+          transparent 0deg,
+          rgba(212, 175, 55, 0.16) 55deg,
+          transparent 130deg,
+          rgba(120, 170, 220, 0.12) 210deg,
+          transparent 290deg,
+          transparent 360deg);
+      filter: blur(50px);
+      animation: ciHaloSpin 22s linear infinite;
+      z-index: 0;
+    }
+
+    @keyframes ciHaloSpin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    /* Tối viền xung quanh - giữ vùng trung tâm (nơi đặt ảnh) sáng rõ,
+           bốn góc và rìa màn hình chìm vào bóng tối như trong nhà hát */
+    .ci-vignette {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background: radial-gradient(ellipse 62% 55% at 50% 52%,
+          transparent 0%,
+          transparent 38%,
+          rgba(10, 1, 3, 0.55) 72%,
+          rgba(5, 0, 1, 0.92) 100%);
+    }
+
+    /* Quầng sáng vàng ấm, mềm mại ở trung tâm - không có cạnh/góc như
+           chùm đèn sân khấu cũ, chỉ là một lớp ánh sáng tỏa nhẹ phía sau
+           ảnh, tạo chiều sâu sang trọng mà không bị "gắt" hay lộ hình khối */
+    .ci-glow {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: min(85vmin, 620px);
+      height: min(85vmin, 620px);
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      background: radial-gradient(circle at center,
+          rgba(253, 236, 178, 0.22) 0%,
+          rgba(212, 175, 55, 0.10) 40%,
+          transparent 72%);
+      filter: blur(40px);
+      z-index: 0;
+      pointer-events: none;
+      animation: ciGlowBreath 5s ease-in-out infinite;
+    }
+
+    @keyframes ciGlowBreath {
+
+      0%,
+      100% {
+        opacity: 0.75;
+        transform: translate(-50%, -50%) scale(0.96);
+      }
+
+      50% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1.05);
+      }
+    }
+
+    #logo-intro {
+      background: radial-gradient(ellipse at 50% 32%, #b5131e 0%, #8a0e19 48%, #570811 80%, #3a050b 100%);
+      transition: opacity 1.2s cubic-bezier(0.45, 0, 0.55, 1),
+        transform 1.2s cubic-bezier(0.45, 0, 0.55, 1),
+        filter 1.2s cubic-bezier(0.45, 0, 0.55, 1);
+      -webkit-touch-callout: none;
+      user-select: none;
+      touch-action: manipulation;
+    }
+
+    #logo-particles {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      opacity: 0;
+      transition: opacity 1.4s ease;
+      pointer-events: none;
+    }
+
+    #logo-particles.on {
+      opacity: 1;
+    }
+
+    #logo-light-layer {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    #logo-glow-core {
+      position: absolute;
+      left: 50%;
+      top: 48%;
+      width: min(70vmin, 520px);
+      height: min(70vmin, 520px);
+      background: radial-gradient(circle,
+          rgba(255, 224, 150, 0.34) 0%,
+          rgba(212, 175, 55, 0.16) 32%,
+          rgba(242, 111, 33, 0.06) 52%,
+          rgba(212, 175, 55, 0) 70%);
+      opacity: 0;
+      filter: blur(2px);
+      pointer-events: none;
+      will-change: transform, opacity;
+    }
+
+    #logo-stage {
+      position: relative;
+      z-index: 3;
+      /* Điện thoại dọc: ~82vw. Màn ngang/thấp: bị chặn bởi vh.
+               Desktop: trần 560px — đúng tỉ lệ tấm logo vuông của file cũ. */
+      width: min(82vw, 72vh, 560px);
+      max-width: 560px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    #logo-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+    }
+
+    #logo-wrap>* {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    #logo-glow-shape {
+      background-image: url("logo-th.png");
+      background-size: contain;
+      background-repeat: no-repeat;
+      background-position: center;
+      filter: blur(26px) saturate(1.5) brightness(1.6);
+      opacity: 0;
+      transform: scale(1.06);
+      pointer-events: none;
+    }
+
+    #logo-assembly {
+      opacity: 1;
+      pointer-events: none;
+    }
+
+    #logo-final {
+      object-fit: contain;
+      opacity: 0;
+      -webkit-user-drag: none;
+      user-select: none;
+      pointer-events: none;
+      filter: drop-shadow(0 0 18px rgba(212, 175, 55, 0.28));
+    }
+
+    #logo-sweep {
+      -webkit-mask-image: url("logo-th.png");
+      mask-image: url("logo-th.png");
+      -webkit-mask-size: contain;
+      mask-size: contain;
+      -webkit-mask-repeat: no-repeat;
+      mask-repeat: no-repeat;
+      -webkit-mask-position: center;
+      mask-position: center;
+      background: linear-gradient(100deg,
+          transparent 22%,
+          rgba(255, 244, 205, 0.25) 38%,
+          rgba(255, 255, 250, 1) 47%,
+          rgba(255, 255, 255, 1) 50%,
+          rgba(255, 255, 250, 1) 53%,
+          rgba(255, 244, 205, 0.25) 62%,
+          transparent 78%);
+      background-size: 300% 100%;
+      background-repeat: no-repeat;
+      background-position: -130% 0;
+      mix-blend-mode: normal;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    #logo-flash {
+      -webkit-mask-image: url("logo-th.png");
+      mask-image: url("logo-th.png");
+      -webkit-mask-size: contain;
+      mask-size: contain;
+      -webkit-mask-repeat: no-repeat;
+      mask-repeat: no-repeat;
+      -webkit-mask-position: center;
+      mask-position: center;
+      background: #fff6df;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    @media (max-width: 520px) {
+      #logo-stage {
+        width: min(86vw, 70vh, 560px);
+      }
+    }
+
+    @media (max-height: 500px) and (orientation: landscape) {
+      #logo-stage {
+        width: min(68vh, 52vw, 420px);
+      }
+    }
+
+    /* ===== HIỆU NĂNG + RESPONSIVE (đặt cuối để ghi đè) ===== */
+    .gt {
+      animation: none
+    }
+
+    .ci-halo {
+      filter: none;
+      will-change: transform
+    }
+
+    .ci-glow {
+      filter: none
+    }
+
+    .ci-exit {
+      filter: none !important;
+      transform: scale(1.03)
+    }
+
+    .pi-top,
+    .pi-cap {
+      transition: opacity 1.2s, transform 1.2s
+    }
+
+    #cover,
+    #card {
+      height: 100vh;
+      height: 100dvh
+    }
+
+    #cover {
+      overflow-y: auto;
+      justify-content: space-evenly
+    }
+
+    .pg {
+      min-height: 100vh;
+      min-height: 100dvh
+    }
+
+    #scroll {
+      overscroll-behavior: contain;
+      -webkit-overflow-scrolling: touch
+    }
+
+    #card {
+      left: 50%;
+      right: auto;
+      width: min(100vw, 520px);
+      transform: translateX(-50%);
+      box-shadow: 0 0 90px rgba(0, 0, 0, .75)
+    }
+
+    body {
+      background: radial-gradient(ellipse at 50% 30%, #7a0b16, #570811 70%)
+    }
+
+    #card:before {
+      inset: calc(10px + env(safe-area-inset-top)) 10px calc(10px + env(safe-area-inset-bottom))
+    }
+
+    .ctl {
+      top: calc(20px + env(safe-area-inset-top))
+    }
+
+    .lw {
+      position: absolute;
+      left: 50%;
+      top: 0;
+      height: 100%;
+      width: min(100%, 520px);
+      transform: translateX(-50%)
+    }
+
+    .ln {
+      will-change: transform
+    }
+
+    .pg.gp {
+      padding-left: 0;
+      padding-right: 0
+    }
+
+    .gal {
+      width: 100%;
+      padding: 8px calc((100% - min(66vw, 270px))/2) 20px;
+      overscroll-behavior-x: contain
+    }
+
+    .gl {
+      flex: 0 0 min(66vw, 270px)
+    }
+
+    /* LÌ XÌ MỚI */
+    .cv-h {
+      margin-top: calc(20px + env(safe-area-inset-top))
+    }
+
+    .cv-h,
+    .hint {
+      transition: opacity .6s
+    }
+
+    #cover.op .cv-h,
+    #cover.op .hint {
+      opacity: 0
+    }
+
+    .li {
+      position: relative;
+      width: min(56vw, 250px, 27dvh);
+      aspect-ratio: 240/390;
+      margin: 26px 0 20px;
+      cursor: pointer;
+      animation: flt 5s ease-in-out infinite;
+      will-change: transform;
+      -webkit-tap-highlight-color: transparent;
+      flex: none;
+      perspective: 900px
+    }
+
+    @keyframes flt {
+      50% {
+        transform: translateY(-7px)
+      }
+    }
+
+    .li:before {
+      content: "";
+      position: absolute;
+      left: 6%;
+      right: 6%;
+      bottom: -16px;
+      height: 20px;
+      background: radial-gradient(ellipse, rgba(0, 0, 0, .6), transparent 70%)
+    }
+
+    .li svg {
+      display: block;
+      width: 100%;
+      height: 100%
+    }
+
+    .li svg.df {
+      position: absolute;
+      width: 0;
+      height: 0
+    }
+
+    .li .bk,
+    .li .pk {
+      position: absolute;
+      inset: 0
+    }
+
+    .li .bk {
+      z-index: 0;
+      filter: drop-shadow(0 12px 22px rgba(0, 0, 0, .55)) drop-shadow(0 0 1px rgba(243, 214, 117, .6))
+    }
+
+    .li .pk {
+      z-index: 3
+    }
+
+    .li .shn {
+      position: absolute;
+      inset: 0;
+      z-index: 6;
+      border-radius: 14px;
+      overflow: hidden;
+      pointer-events: none;
+      transition: opacity .4s
+    }
+
+    .li .shine {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      width: 40%;
+      background: linear-gradient(100deg, transparent, rgba(255, 244, 218, .28), transparent);
+      transform: translateX(-160%) skewX(-18deg);
+      animation: shn 4.8s 1.2s infinite;
+      will-change: transform
+    }
+
+    @keyframes shn {
+
+      55%,
+      100% {
+        transform: translateX(380%) skewX(-18deg)
+      }
+    }
+
+    .li .sheet {
+      position: absolute;
+      left: 10%;
+      right: 10%;
+      top: 7%;
+      bottom: 12%;
+      z-index: 2;
+      border-radius: 6px;
+      border: 1px solid #aa7c11;
+      box-shadow: inset 0 0 0 3px #fff9ea, inset 0 0 0 4px rgba(170, 124, 17, .55);
+      background: linear-gradient(#fff9ea, #f6e3a1);
+      text-align: center;
+      color: #7d0c18;
+      padding: 18% 8% 0;
+      transition: transform 1.1s .35s cubic-bezier(.2, .8, .2, 1);
+      will-change: transform
+    }
+
+    .li .sheet b {
+      display: block;
+      font-size: clamp(.9rem, 4vw, 1.15rem)
+    }
+
+    .li .sheet em {
+      display: block;
+      font: normal clamp(1.2rem, 6vw, 1.6rem)/1.1 'Great Vibes', cursive;
+      margin-top: 4px;
+      word-break: break-word
+    }
+
+    .li .sheet i {
+      display: block;
+      font: 600 .5rem 'Montserrat';
+      letter-spacing: .25em;
+      font-style: normal;
+      margin-top: 10px;
+      color: #a3121f
+    }
+
+    .li .flap {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 0;
+      height: 44.1%;
+      z-index: 4;
+      transform-origin: top;
+      transition: transform .9s cubic-bezier(.6, 0, .3, 1), z-index 0s .45s, filter .9s;
+      filter: drop-shadow(0 7px 7px rgba(0, 0, 0, .42))
+    }
+
+    .li .seal {
+      position: absolute;
+      left: 50%;
+      top: 44.1%;
+      width: 30%;
+      margin: -15% 0 0 -15%;
+      aspect-ratio: 1;
+      z-index: 5;
+      transition: opacity .45s, transform .6s;
+      animation: pl 2.6s ease-in-out infinite;
+      will-change: transform;
+      filter: drop-shadow(0 3px 5px rgba(0, 0, 0, .5))
+    }
+
+    @keyframes pl {
+      50% {
+        transform: scale(1.07)
+      }
+    }
+
+    .li.open {
+      animation: none
+    }
+
+    .li.open .seal {
+      opacity: 0;
+      transform: scale(1.7);
+      animation: none
+    }
+
+    .li.open .shn {
+      opacity: 0
+    }
+
+    .li.open .flap {
+      transform: rotateX(180deg);
+      z-index: 1;
+      filter: brightness(.72)
+    }
+
+    .li.open .sheet {
+      transform: translateY(-44%)
+    }
+
+    /* ===== THIỆP CUỘN TỰ ĐỘNG — khung như thiệp Top 100 ===== */
+    #card {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: calc(10px + env(safe-area-inset-top)) 10px calc(10px + env(safe-area-inset-bottom));
+      background: #570811
+    }
+
+    #card:before {
+      display: none
+    }
+
+    .cf {
+      position: relative;
+      width: 100%;
+      max-width: 480px;
+      height: 100%;
+      max-height: 920px
+    }
+
+    @media (min-width:640px) {
+      .cf {
+        max-width: 560px
+      }
+    }
+
+    #scroll {
+      height: 100%;
+      overflow-y: auto;
+      scroll-snap-type: none;
+      overscroll-behavior: contain;
+      border: 2px solid rgba(212, 175, 55, .7);
+      border-radius: 16px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, .6);
+      background: linear-gradient(180deg, #b5131e 0%, #8a0e19 45%, #570811 100%)
+    }
+
+    .cf .ctl {
+      top: 12px;
+      right: 12px;
+      left: auto;
+      border-radius: 10px;
+      z-index: 20
+    }
+
+    .ch {
+      padding: 38px 18px 22px;
+      text-align: center;
+      background: linear-gradient(90deg, #570811, #8a0e19, #570811);
+      border-bottom: 1px solid rgba(212, 175, 55, .4)
+    }
+
+    .ch img {
+      height: 56px;
+      width: auto;
+      margin: 0 auto 14px;
+      display: block
+    }
+
+    .cb {
+      padding: 30px 20px 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 42px;
+      text-align: center
+    }
+
+    .rl {
+      opacity: 0;
+      transform: translateY(34px);
+      transition: opacity 1s cubic-bezier(.16, .84, .44, 1), transform 1s cubic-bezier(.16, .84, .44, 1)
+    }
+
+    .rl.in {
+      opacity: 1;
+      transform: none
+    }
+
+    .cb .pf {
+      margin: 0 auto 24px
+    }
+
+    .gg {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      max-width: 420px;
+      margin: 0 auto
+    }
+
+    .ph {
+      position: relative;
+      padding: 5px;
+      border-radius: 14px;
+      background: linear-gradient(145deg, #fff4da 0%, #d4af37 35%, #aa7c11 65%, #d4af37 100%);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, .65), 0 0 25px rgba(212, 175, 55, .25)
+    }
+
+    .ph.v {
+      aspect-ratio: 9/16
+    }
+
+    .ph.w {
+      grid-column: 1/-1;
+      aspect-ratio: 16/9
+    }
+
+    .ph .im {
+      position: relative;
+      display: block;
+      width: 100%;
+      height: 100%;
+      border-radius: 10px;
+      overflow: hidden;
+      background: linear-gradient(160deg, #b5131e, #570811)
+    }
+
+    .ph .im img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block
+    }
+
+    .ph .cp {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 18px 8px 10px;
+      text-align: center;
+      background: linear-gradient(to top, rgba(74, 6, 13, .92), transparent);
+      font: italic 700 .85rem 'Cormorant Garamond', serif;
+      color: #fdecb2;
+      z-index: 2
+    }
+
+    .ph .c {
+      position: absolute;
+      width: 18px;
+      height: 18px;
+      border-color: #fff9e6;
+      opacity: .85;
+      z-index: 3;
+      pointer-events: none
+    }
+
+    .ph .c.tl {
+      top: 11px;
+      left: 11px;
+      border-top: 2px solid;
+      border-left: 2px solid;
+      border-radius: 4px 0 0 0
+    }
+
+    .ph .c.br {
+      bottom: 11px;
+      right: 11px;
+      border-bottom: 2px solid;
+      border-right: 2px solid;
+      border-radius: 0 0 4px 0
+    }
+
+    #asb {
+      position: absolute;
+      left: 50%;
+      bottom: 16px;
+      transform: translateX(-50%);
+      z-index: 20;
+      padding: 6px 14px;
+      border-radius: 8px;
+      border: 1px solid rgba(212, 175, 55, .35);
+      background: rgba(74, 6, 13, .72);
+      font: 600 .56rem 'Montserrat';
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--gold2);
+      white-space: nowrap;
+      opacity: 0;
+      transition: opacity .5s;
+      pointer-events: none
+    }
+
+    #asb.on {
+      opacity: .9
+    }
+
+
+    /* ===== TẾT: ảnh nổ pháo hoa -> chúc mừng năm mới -> câu đối thả xuống -> lì xì treo rơi xuống, đóng dấu ===== */
+    #fw {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 4;
+      pointer-events: none
+    }
+
+    #pi.pi-out {
+      opacity: 0
+    }
+
+    .ci-frame.ci-trio.pop {
+      opacity: 0;
+      box-shadow: 0 0 0 rgba(0, 0, 0, 0);
+      transition: opacity .75s ease, transform .75s cubic-bezier(.5, 0, .8, .4)
+    }
+
+    #f1.ci-trio.pop {
+      transform: translateY(calc(-1*var(--to))) scale(.55)
+    }
+
+    #f2.ci-trio.pop {
+      transform: translateY(0) scale(.55)
+    }
+
+    #f3.ci-trio.pop {
+      transform: translateY(var(--to)) scale(.55)
+    }
+
+    .gr {
+      position: absolute;
+      inset: 0;
+      z-index: 6;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      pointer-events: none;
+      opacity: 0;
+      padding: 0 16px
+    }
+
+    .gr.on {
+      animation: grIn 3s cubic-bezier(.3, .6, .3, 1) both
+    }
+
+    @keyframes grIn {
+      0% {
+        opacity: 0;
+        transform: translateY(22px) scale(.95)
+      }
+
+      22% {
+        opacity: 1;
+        transform: none
+      }
+
+      78% {
+        opacity: 1;
+        transform: translateY(-4px)
+      }
+
+      100% {
+        opacity: 0;
+        transform: translateY(-16px) scale(1.03)
+      }
+    }
+
+    .gr .g1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: clamp(2.9rem, 15.5vw, 5.4rem);
+      line-height: 1.08;
+      filter: drop-shadow(0 0 18px rgba(243, 214, 117, .55))
+    }
+
+    .gr .g2 {
+      font: 700 clamp(.78rem, 3.6vw, 1.15rem) 'Cinzel', serif;
+      letter-spacing: .5em;
+      margin: 10px 0 0 .5em;
+      color: var(--pink)
+    }
+
+    .gr .g3 {
+      font: 600 clamp(.52rem, 2.4vw, .72rem) 'Montserrat', sans-serif;
+      letter-spacing: .34em;
+      margin: 16px 0 0 .34em;
+      color: var(--gold2);
+      text-transform: uppercase
+    }
+
+    .gr i {
+      display: block;
+      width: min(46vw, 200px);
+      height: 1px;
+      margin: 16px auto 0;
+      background: linear-gradient(90deg, transparent, var(--gold2), transparent)
+    }
+
+    /* lì xì treo trên sợi chỉ vàng */
+    .liw {
+      position: relative
+    }
+
+    .liw:before {
+      content: "";
+      position: absolute;
+      left: 50%;
+      bottom: calc(100% - 26px);
+      height: 130vh;
+      width: 2px;
+      margin-left: -1px;
+      background: linear-gradient(to top, #f3d675, #aa7c11 45%, #7a5409);
+      box-shadow: 0 0 6px rgba(243, 214, 117, .45)
+    }
+
+    .liw:after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 19px;
+      width: 11px;
+      height: 11px;
+      margin-left: -5.5px;
+      transform: rotate(45deg);
+      background: linear-gradient(135deg, #fff4da, #d4af37 60%, #9a6f14);
+      border: 1px solid #7a5409;
+      z-index: 7;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, .45)
+    }
+
+    .liw .li {
+      animation: none
+    }
+
+    .liw {
+      transform-origin: 50% -45vh
+    }
+
+    .liw.hang {
+      animation: hangIn 2.1s both, sway 6.5s ease-in-out 2.1s infinite
+    }
+
+    @keyframes hangIn {
+      0% {
+        transform: translateY(-105vh) rotate(0);
+        animation-timing-function: cubic-bezier(.3, .7, .35, 1)
+      }
+
+      52% {
+        transform: translateY(16px) rotate(3.4deg);
+        animation-timing-function: ease-in-out
+      }
+
+      70% {
+        transform: translateY(-5px) rotate(-2.4deg);
+        animation-timing-function: ease-in-out
+      }
+
+      85% {
+        transform: translateY(2px) rotate(1.2deg);
+        animation-timing-function: ease-in-out
+      }
+
+      100% {
+        transform: translateY(0) rotate(0)
+      }
+    }
+
+    @keyframes sway {
+
+      0%,
+      100% {
+        transform: rotate(0)
+      }
+
+      30% {
+        transform: rotate(.9deg)
+      }
+
+      70% {
+        transform: rotate(-.9deg)
+      }
+    }
+
+    /* câu đối đỏ hai bên */
+    .cdui {
+      position: absolute;
+      top: 0;
+      z-index: 2;
+      width: clamp(42px, 11.5vw, 70px);
+      height: min(70vh, 520px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transform: translateY(-110%);
+      border: 2px solid #d4af37;
+      border-top: 0;
+      border-radius: 0 0 6px 6px;
+      background: linear-gradient(90deg, #a3121f, #c8141f 45%, #a3121f);
+      box-shadow: inset 0 0 0 3px #8f0e1a, inset 0 0 0 4px rgba(243, 214, 117, .55), 0 14px 30px rgba(0, 0, 0, .55)
+    }
+
+    .cdui.l {
+      left: clamp(8px, 3.4vw, 30px)
+    }
+
+    .cdui.r {
+      right: clamp(8px, 3.4vw, 30px)
+    }
+
+    .cdui:before {
+      content: "";
+      position: absolute;
+      top: -2px;
+      left: -7px;
+      right: -7px;
+      height: 9px;
+      border-radius: 5px;
+      background: linear-gradient(#fff4da, #d4af37 55%, #8a620f);
+      box-shadow: 0 3px 6px rgba(0, 0, 0, .4)
+    }
+
+    .cdui:after {
+      content: "";
+      position: absolute;
+      bottom: -26px;
+      left: 50%;
+      width: 2px;
+      height: 24px;
+      margin-left: -1px;
+      background: linear-gradient(#d4af37, #f3d675);
+      box-shadow: 0 12px 0 -0px transparent
+    }
+
+    .cdui span {
+      writing-mode: vertical-rl;
+      text-orientation: upright;
+      font: 700 clamp(.62rem, 3vw, .86rem) 'Montserrat', sans-serif;
+      letter-spacing: .22em;
+      color: #fdecb2;
+      text-shadow: 0 1px 6px rgba(0, 0, 0, .5);
+      white-space: nowrap
+    }
+
+    #cover.go .cdui {
+      animation: cdDrop 1.35s cubic-bezier(.2, .9, .25, 1) both
+    }
+
+    #cover.go .cdui.r {
+      animation-delay: .2s
+    }
+
+    @keyframes cdDrop {
+      0% {
+        opacity: 0;
+        transform: translateY(-110%)
+      }
+
+      18% {
+        opacity: 1
+      }
+
+      62% {
+        transform: translateY(2.5%)
+      }
+
+      82% {
+        transform: translateY(-1%)
+      }
+
+      100% {
+        opacity: 1;
+        transform: none
+      }
+    }
+
+
+    /* ===== INTRO MỚI: tường tranh 2 ảnh dọc + 3 ảnh ngang, nền xanh đêm; lụa đỏ cuộn lên như rèm ===== */
+    #pi {
+      background: radial-gradient(60% 38% at 50% 112%, rgba(212, 175, 55, .2), transparent 70%), radial-gradient(120% 90% at 50% 36%, #172a52 0%, #0d1834 46%, #05091a 100%)
+    }
+
+    #pi .ci-vignette {
+      background: radial-gradient(ellipse at center, transparent 55%, rgba(2, 4, 12, .7) 100%)
+    }
+
+    .pi-h,
+    .pi-f {
+      position: absolute;
+      left: 0;
+      right: 0;
+      text-align: center;
+      color: #e9d9a6;
+      opacity: 0;
+      transition: opacity 1.2s;
+      z-index: 3;
+      white-space: nowrap
+    }
+
+    .pi-h {
+      top: calc(4.6vh + env(safe-area-inset-top));
+      font: 600 clamp(.58rem, 2.7vw, .8rem) 'Cinzel', serif;
+      letter-spacing: .5em;
+      padding-left: .5em
+    }
+
+    .pi-f {
+      bottom: calc(4.2vh + env(safe-area-inset-bottom));
+      font: 600 clamp(.52rem, 2.3vw, .7rem) 'Montserrat', sans-serif;
+      letter-spacing: .42em;
+      padding-left: .42em;
+      text-transform: uppercase
+    }
+
+    .pi-h.on,
+    .pi-f.on {
+      opacity: .92
+    }
+
+    #board {
+      position: relative;
+      z-index: 2;
+      width: min(90vw, calc(72vh*.86), 560px);
+      aspect-ratio: 10.73/12.48
+    }
+
+    .ph {
+      position: absolute;
+      box-sizing: border-box;
+      padding: 4px;
+      border-radius: 3px;
+      background: linear-gradient(160deg, #fbf3dc, #ecd9a4);
+      box-shadow: 0 16px 34px rgba(0, 0, 0, .65), 0 0 0 1px rgba(243, 214, 117, .55)
+    }
+
+    .ph img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 1px;
+      background: linear-gradient(160deg, #1b2d57, #0a1228)
+    }
+
+    .ph.v {
+      width: 31.69%;
+      height: 48.4%;
+      z-index: 3
+    }
+
+    #v1 {
+      left: 0;
+      top: 0
+    }
+
+    #v2 {
+      left: 0;
+      top: 51.6%
+    }
+
+    .ph.l {
+      left: 35.41%;
+      width: 64.59%;
+      height: 31.2%;
+      opacity: 0;
+      transform: translateX(70px)
+    }
+
+    #l1 {
+      top: 0
+    }
+
+    #l2 {
+      top: 34.4%
+    }
+
+    #l3 {
+      top: 68.8%
+    }
+
+    .ph.l.in {
+      opacity: 1;
+      transform: none;
+      transition: opacity .9s ease, transform 1.1s cubic-bezier(.2, .8, .2, 1)
+    }
+
+    .sheen {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 6
+    }
+
+    .sheen i {
+      position: absolute;
+      top: -10%;
+      bottom: -10%;
+      left: 0;
+      width: 30%;
+      background: linear-gradient(100deg, transparent, rgba(255, 244, 218, .34), transparent);
+      transform: translateX(-140%) skewX(-16deg)
+    }
+
+    .sheen.go i {
+      animation: shn2 1.6s ease-in-out
+    }
+
+    @keyframes shn2 {
+      to {
+        transform: translateX(430%) skewX(-16deg)
+      }
+    }
+
+    /* lụa đỏ quét qua */
+    .sk {
+      position: absolute;
+      top: -7%;
+      bottom: -7%;
+      left: -22%;
+      width: 144%;
+      z-index: 8;
+      transform: translateX(-112%) skewX(-12deg);
+      will-change: transform;
+      transition: transform 1.05s cubic-bezier(.65, 0, .25, 1)
+    }
+
+    .sk.in {
+      transform: translateX(0) skewX(-12deg)
+    }
+
+    .sk1 {
+      background: linear-gradient(90deg, #8a620f, #f3d675 82%, #fff4da)
+    }
+
+    .sk2 {
+      background: linear-gradient(90deg, #3d0610, #6e0b17)
+    }
+
+    .sk3 {
+      background: repeating-linear-gradient(100deg, rgba(255, 255, 255, .05) 0 2.5%, transparent 2.5% 7%), linear-gradient(105deg, #8f0e1a 0%, #cf1f2c 28%, #a3121f 52%, #e0303b 74%, #a3121f 100%)
+    }
+
+    .sk3:after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(100deg, transparent 30%, rgba(255, 228, 200, .18) 48%, transparent 66%);
+      animation: silk 3.4s ease-in-out infinite
+    }
+
+    @keyframes silk {
+
+      0%,
+      100% {
+        transform: translateX(-18%)
+      }
+
+      50% {
+        transform: translateX(18%)
+      }
+    }
+
+    .hem {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 7px;
+      z-index: 12;
+      opacity: 0;
+      background: linear-gradient(90deg, #8a620f, #f3d675, #fff4da, #f3d675, #8a620f);
+      box-shadow: 0 -8px 20px rgba(212, 175, 55, .5)
+    }
+
+    .hem.on {
+      opacity: 1
+    }
+
+    #fw {
+      z-index: 14
+    }
+
+    .gr {
+      z-index: 16
+    }
+
+    .gr.on {
+      animation-duration: 2.8s
+    }
+
+    #pi.lift {
+      transform: translateY(-106%);
+      transition: transform 1.3s cubic-bezier(.7, 0, .2, 1)
+    }
+
+    /* câu đối: chữ dọc, tự co cho vừa khung */
+    .cdui span {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      height: calc(100% - 56px);
+      writing-mode: horizontal-tb;
+      text-orientation: mixed;
+      white-space: normal;
+      letter-spacing: 0;
+      font: 700 min(clamp(.62rem, 3.6vw, 1.15rem), calc((min(70vh, 520px) - 64px)/(var(--n)*1.36)))/1.36 'Montserrat', sans-serif;
+      color: #fdecb2;
+      text-shadow: 0 1px 6px rgba(0, 0, 0, .5)
+    }
+
+    .cdui span b {
+      display: block;
+      font-weight: 700;
+      line-height: 1.36
+    }
+
+    .cdui span u {
+      display: block;
+      height: 0;
+      flex: 0 0 0;
+      text-decoration: none
+    }
+
+
+    /* ===== NỀN ĐỎ SON TẾT cho toàn thiệp ===== */
+    body {
+      background: radial-gradient(ellipse at 50% 30%, #a3121f, #570811 70%)
+    }
+
+    #tap {
+      background: radial-gradient(ellipse at 50% 45%, #c4161f 0%, #9a0f1a 55%, #570811 100%)
+    }
+
+    #cover,
+    #pi {
+      background: radial-gradient(ellipse at 50% 34%, #c4161f 0%, #a3121f 34%, #7a0b16 72%, #570811 100%)
+    }
+
+    #card {
+      background: #570811
+    }
+
+    #pi .ci-vignette {
+      background: radial-gradient(ellipse at center, transparent 55%, rgba(60, 4, 10, .55) 100%)
+    }
+
+    /* dê Đinh Mùi chạy, đẩy cảnh ảnh sang phải để lộ bao lì xì */
+    #fw {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 130;
+      pointer-events: none
+    }
+
+    #goat {
+      position: fixed;
+      left: 0;
+      top: 50%;
+      width: clamp(250px, 72vw, 560px);
+      z-index: 140;
+      pointer-events: none;
+      display: none;
+      transform: translate3d(-130vw, -50%, 0);
+      will-change: transform;
+      filter: drop-shadow(0 12px 16px rgba(60, 4, 10, .5)) drop-shadow(0 0 18px rgba(243, 214, 117, .45))
+    }
+
+    #goat.run {
+      display: block
+    }
+
+    #goat svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      overflow: visible
+    }
+
+    .gbob {
+      transform-box: fill-box;
+      transform-origin: 50% 60%;
+      animation: gbob .42s ease-in-out infinite
+    }
+
+    @keyframes gbob {
+
+      0%,
+      100% {
+        transform: translateY(0) rotate(0)
+      }
+
+      50% {
+        transform: translateY(-7px) rotate(-1.6deg)
+      }
+    }
+
+    .lg {
+      transform-box: fill-box;
+      transform-origin: 50% 0%;
+      animation: gal .42s linear infinite
+    }
+
+    .l1 {
+      animation-delay: 0s
+    }
+
+    .l2 {
+      animation-delay: -.05s
+    }
+
+    .l4 {
+      animation-delay: -.21s
+    }
+
+    .l3 {
+      animation-delay: -.26s
+    }
+
+    @keyframes gal {
+
+      0%,
+      100% {
+        transform: rotate(-34deg)
+      }
+
+      50% {
+        transform: rotate(34deg)
+      }
+    }
+
+    .gscarf {
+      transform-box: fill-box;
+      transform-origin: 100% 20%;
+      animation: gsc .3s ease-in-out infinite alternate
+    }
+
+    @keyframes gsc {
+      from {
+        transform: skewY(-5deg) scaleX(1)
+      }
+
+      to {
+        transform: skewY(5deg) scaleX(.95)
+      }
+    }
+
+    #pi.push {
+      transition: none;
+      will-change: transform;
+      box-shadow: -18px 0 44px rgba(50, 3, 8, .5)
+    }
+
+    #pi.push:after {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 6px;
+      z-index: 20;
+      background: linear-gradient(180deg, #8a620f, #f3d675, #fff4da, #f3d675, #8a620f);
+      box-shadow: 0 0 18px rgba(243, 214, 117, .7)
+    }
+
+    #cover.go .cdui.r {
+      animation: none
+    }
+
+    #cover.go2 .cdui.r {
+      animation: cdDrop 1.35s cubic-bezier(.2, .9, .25, 1) both;
+      animation-delay: 0s
+    }
+
+    /* ===== THIỆP BÊN TRONG: kiểu mới ===== */
+    .cf {
+      max-width: 480px
+    }
+
+    #scroll {
+      border-radius: 6px;
+      border: 2px solid #d4af37;
+      box-shadow: inset 0 0 0 5px #8f0e1a, inset 0 0 0 6px rgba(243, 214, 117, .45), 0 20px 60px rgba(0, 0, 0, .6);
+      background: repeating-linear-gradient(45deg, rgba(243, 214, 117, .055) 0 1px, transparent 1px 18px), repeating-linear-gradient(-45deg, rgba(243, 214, 117, .055) 0 1px, transparent 1px 18px), linear-gradient(180deg, #b5131e 0%, #9a0f1a 38%, #7a0b16 100%)
+    }
+
+    .nh {
+      padding: 44px 20px 30px;
+      text-align: center;
+      background: linear-gradient(180deg, rgba(60, 4, 10, .35), transparent)
+    }
+
+    .nh img {
+      height: 50px;
+      width: auto;
+      margin: 0 auto 18px;
+      display: block
+    }
+
+    .rb {
+      display: inline-block;
+      margin: 0 0 16px;
+      padding: 7px 30px;
+      font: 700 .62rem 'Montserrat', sans-serif;
+      letter-spacing: .32em;
+      color: #8f0e1a;
+      background: linear-gradient(#fff4da, #eed99a);
+      clip-path: polygon(0 0, 100% 0, calc(100% - 12px) 50%, 100% 100%, 0 100%, 12px 50%)
+    }
+
+    .nfall {
+      font: 700 .74rem 'Montserrat', sans-serif;
+      letter-spacing: .4em;
+      color: #fdecb2;
+      margin-top: 10px;
+      padding-left: .4em
+    }
+
+    .dvg {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      max-width: 270px;
+      margin: 20px auto 0
+    }
+
+    .dvg:before,
+    .dvg:after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #f3d675)
+    }
+
+    .dvg:after {
+      background: linear-gradient(90deg, #f3d675, transparent)
+    }
+
+    .dvg svg {
+      width: 34px;
+      height: 34px;
+      flex: none;
+      filter: drop-shadow(0 2px 4px rgba(60, 4, 10, .5))
+    }
+
+    .cb {
+      padding: 34px 20px 46px;
+      gap: 48px
+    }
+
+    .nsec {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 16px;
+      font: 600 .66rem 'Montserrat', sans-serif;
+      letter-spacing: .34em;
+      text-transform: uppercase;
+      color: #f3d675
+    }
+
+    .nsec:before,
+    .nsec:after {
+      content: "";
+      width: 26px;
+      height: 1px;
+      background: #f3d675;
+      opacity: .75
+    }
+
+    .ng {
+      position: relative;
+      margin: 0 auto 16px;
+      padding: 28px 26px;
+      min-width: min(76vw, 330px);
+      max-width: 100%;
+      color: #a3121f;
+      border-radius: 3px;
+      background: linear-gradient(#fffaf0, #f3e3b5);
+      box-shadow: inset 0 0 0 5px #fffaf0, inset 0 0 0 6px rgba(212, 175, 55, .85), 0 16px 34px rgba(60, 4, 10, .5)
+    }
+
+    .ng h3 {
+      font-size: clamp(2.2rem, 11vw, 3.4rem);
+      line-height: 1.15;
+      color: #a3121f;
+      word-break: break-word
+    }
+
+    .nsub {
+      max-width: 330px;
+      margin: 0 auto;
+      font: italic 600 1.08rem/1.5 'Cormorant Garamond', serif;
+      color: #fff4da
+    }
+
+    .np {
+      position: relative;
+      width: 176px;
+      aspect-ratio: 3/4;
+      margin: 4px auto 28px;
+      padding: 6px;
+      border-radius: 3px;
+      background: linear-gradient(#fffaf0, #f3e3b5);
+      box-shadow: 0 16px 34px rgba(60, 4, 10, .55), 0 0 0 1px rgba(243, 214, 117, .6)
+    }
+
+    .np img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      background: linear-gradient(160deg, #a3121f, #5a0911)
+    }
+
+    .ntag {
+      position: absolute;
+      left: 50%;
+      bottom: -15px;
+      transform: translateX(-50%);
+      white-space: nowrap;
+      padding: 7px 28px;
+      font: 700 .6rem 'Montserrat', sans-serif;
+      letter-spacing: .3em;
+      color: #fdecb2;
+      background: linear-gradient(#e5303c, #8f0e1a);
+      clip-path: polygon(0 0, 100% 0, calc(100% - 10px) 50%, 100% 100%, 0 100%, 10px 50%)
+    }
+
+    .nn {
+      font: 700 clamp(1.02rem, 4.8vw, 1.3rem) 'Cinzel', serif;
+      letter-spacing: .1em;
+      color: #fff4da;
+      margin-top: 4px
+    }
+
+    .nm2 {
+      font: italic 600 1.08rem 'Cormorant Garamond', serif;
+      color: #fdecb2;
+      margin-top: 4px
+    }
+
+    .nbs {
+      margin-top: 16px
+    }
+
+    .nb {
+      display: block;
+      max-width: 350px;
+      margin: 8px auto 0;
+      padding: 9px 14px;
+      font: 600 .64rem/1.45 'Montserrat', sans-serif;
+      letter-spacing: .05em;
+      color: #fff4da;
+      background: rgba(255, 244, 218, .1);
+      border: 1px solid rgba(243, 214, 117, .5)
+    }
+
+    .nb.hl {
+      background: linear-gradient(90deg, #d4af37, #fdecb2 50%, #d4af37);
+      color: #6a0a14;
+      border-color: #8a620f;
+      font-weight: 700
+    }
+
+    .gg2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      max-width: 410px;
+      margin: 0 auto
+    }
+
+    .gp2 {
+      position: relative;
+      padding: 6px;
+      border-radius: 3px;
+      background: linear-gradient(#fffaf0, #f3e3b5);
+      box-shadow: 0 16px 34px rgba(60, 4, 10, .55), 0 0 0 1px rgba(243, 214, 117, .55)
+    }
+
+    .gp2.v {
+      aspect-ratio: 9/16
+    }
+
+    .gp2.w {
+      grid-column: 1/-1;
+      aspect-ratio: 16/9
+    }
+
+    .gp2 img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      background: linear-gradient(160deg, #a3121f, #5a0911)
+    }
+
+    .gc {
+      position: absolute;
+      left: 6px;
+      right: 6px;
+      bottom: 6px;
+      padding: 22px 8px 9px;
+      text-align: center;
+      background: linear-gradient(to top, rgba(60, 4, 10, .9), transparent);
+      font: italic 700 .86rem 'Cormorant Garamond', serif;
+      color: #fdecb2
+    }
+
+    .cd2 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      max-width: 340px;
+      margin: 0 auto
+    }
+
+    .cd2 div {
+      padding: 14px 0 10px;
+      border-radius: 3px;
+      background: linear-gradient(#fffaf0, #f3e3b5);
+      box-shadow: 0 10px 22px rgba(60, 4, 10, .45), 0 0 0 1px rgba(243, 214, 117, .55);
+      color: #a3121f
+    }
+
+    .cd2 span {
+      display: block;
+      font: 900 clamp(1.5rem, 7vw, 1.9rem)/1 'Cinzel', serif
+    }
+
+    .cd2 small {
+      display: block;
+      margin-top: 6px;
+      font: 600 .5rem 'Montserrat', sans-serif;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: #8f0e1a
+    }
+
+    .nrow {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 22px
+    }
+
+    .cal2 {
+      flex: none;
+      width: 116px;
+      overflow: hidden;
+      text-align: center;
+      border-radius: 3px;
+      background: linear-gradient(#fffaf0, #f3e3b5);
+      box-shadow: 0 14px 28px rgba(60, 4, 10, .5), 0 0 0 1px rgba(243, 214, 117, .6)
+    }
+
+    .cal2 b {
+      display: block;
+      padding: 7px 4px;
+      font: 700 .56rem 'Montserrat', sans-serif;
+      letter-spacing: .18em;
+      color: #5a0610;
+      background: linear-gradient(#e6c24f, #aa7c11)
+    }
+
+    .cal2 strong {
+      display: block;
+      padding-top: 6px;
+      font: 900 3.3rem/1.05 'Cinzel', serif;
+      color: #a3121f
+    }
+
+    .cal2 small {
+      display: block;
+      padding-bottom: 10px;
+      font: 700 .6rem 'Montserrat', sans-serif;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: #8f0e1a
+    }
+
+    .ntm {
+      text-align: left
+    }
+
+    .nt {
+      font: 700 1.75rem/1.1 'Cinzel', serif;
+      color: #fdecb2
+    }
+
+    .nt+.nt {
+      margin-top: 12px
+    }
+
+    .nt em {
+      display: block;
+      margin-top: 2px;
+      font: italic 600 .95rem 'Cormorant Garamond', serif;
+      color: #fff4da;
+      opacity: .9
+    }
+
+    .nv {
+      font: 900 clamp(1.05rem, 5vw, 1.4rem) 'Cinzel', serif;
+      letter-spacing: .08em
+    }
+
+    .na {
+      max-width: 330px;
+      margin: 8px auto 0;
+      font: italic 600 1.05rem/1.5 'Cormorant Garamond', serif;
+      color: #fff4da
+    }
+
+    .nbtn {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 12px 24px;
+      font: 700 .75rem 'Montserrat', sans-serif;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+      color: #6a0a14;
+      text-decoration: none;
+      border-radius: 4px;
+      background: linear-gradient(90deg, #d4af37, #fdecb2 50%, #d4af37);
+      box-shadow: 0 10px 22px rgba(60, 4, 10, .5)
+    }
+
+    .nbtn svg {
+      vertical-align: -2px;
+      margin-right: 6px
+    }
+
+    .ne p {
+      margin-top: 10px;
+      font: 600 .6rem 'Montserrat', sans-serif;
+      letter-spacing: .3em;
+      color: #fdecb2
+    }
+
+    /* MÀN HÌNH THẤP / NGANG */
+    @media (max-height:700px) {
+      .pg {
+        padding: 56px 24px
+      }
+
+      .p1 img {
+        height: 44px;
+        margin-bottom: 8px
+      }
+
+      .ring {
+        width: 108px;
+        height: 108px;
+        margin-top: 12px
+      }
+
+      .ring span {
+        font-size: 1.8rem
+      }
+
+      .arch {
+        width: 132px;
+        height: 166px
+      }
+
+      .cal strong {
+        font-size: 3rem
+      }
+
+      .plq {
+        padding: 20px 24px
+      }
+
+      .orn {
+        margin: 9px auto
+      }
+
+      #scroll {
+        scroll-snap-type: y proximity
+      }
+
+      .cv-h img {
+        height: 42px
+      }
+    }
+
+    @media (max-height:540px) {
+
+      .ring,
+      .p1 img,
+      .cv-h img {
+        display: none
+      }
+    }
+
+    @media (orientation:landscape) and (max-height:540px) {
+      #cover {
+        flex-direction: row;
+        gap: 6vw;
+        padding: 12px
+      }
+
+      .cv-h {
+        margin: 0
+      }
+
+      .li {
+        margin: 0;
+        width: min(30vw, 200px, 48dvh)
+      }
+
+      .hint {
+        position: absolute;
+        bottom: 8px;
+        padding: 6px 14px;
+        font-size: .58rem
+      }
+    }
+
+    @media (max-width:360px) {
+      .cd {
+        gap: 6px
+      }
+
+      .cd span {
+        font-size: 1.2rem
+      }
+
+      .pg {
+        padding-left: 18px;
+        padding-right: 18px
+      }
+
+      .bd {
+        font-size: .68rem
+      }
+    }
+
+    @media (min-width:900px) and (min-height:800px) {
+      .cv-h h1 {
+        font-size: 1.7rem
+      }
+    }
+
+    @media (prefers-reduced-motion:reduce) {
+
+      .ln,
+      .li,
+      .seal,
+      .shine {
+        animation: none !important
+      }
+    }
+
+    #cover.out {
+      visibility: hidden;
+      transition: opacity .6s, visibility 0s .6s
+    }
+  </style>
+  <!-- KHOÁ HẲN ZOOM (cả phóng to lẫn thu nhỏ) để khung hình không bị lệch -->
+  <style>
+    html,
+    body {
+      touch-action: pan-x pan-y;
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+    }
+
+    /* ===== DỊU MÀU NỀN: đỏ đô ấm thay cho đỏ chói ===== */
+    body {
+      background: radial-gradient(ellipse at 50% 30%, #7a1c28, #4a0e16 72%)
+    }
+
+    #tap {
+      background: radial-gradient(ellipse at 50% 45%, #8f2331 0%, #721a26 55%, #4a0e16 100%)
+    }
+
+    #logo-intro {
+      background: radial-gradient(ellipse at 50% 32%, #8f2331 0%, #721a26 48%, #4a0e16 80%, #33080e 100%)
+    }
+
+    #cover {
+      background: radial-gradient(ellipse at 50% 34%, #8f2331 0%, #7a1c29 36%, #611621 72%, #4a0e16 100%)
+    }
+
+    #pi {
+      background: radial-gradient(60% 42% at 50% 50%, rgba(243, 214, 117, .16), transparent 72%), radial-gradient(ellipse at 50% 34%, #8f2331 0%, #7a1c29 36%, #611621 72%, #4a0e16 100%)
+    }
+
+    #pi .ci-vignette {
+      background: radial-gradient(ellipse at center, transparent 52%, rgba(40, 5, 10, .6) 100%)
+    }
+
+    #card {
+      background: #4a0e16
+    }
+
+    #scroll {
+      box-shadow: inset 0 0 0 5px #751824, inset 0 0 0 6px rgba(243, 214, 117, .45), 0 20px 60px rgba(0, 0, 0, .6);
+      background: repeating-linear-gradient(45deg, rgba(243, 214, 117, .05) 0 1px, transparent 1px 18px), repeating-linear-gradient(-45deg, rgba(243, 214, 117, .05) 0 1px, transparent 1px 18px), linear-gradient(180deg, #8f2331 0%, #7a1c29 40%, #611621 100%)
+    }
+
+    .cdui {
+      background: linear-gradient(90deg, #86202c, #9c2a38 45%, #86202c);
+      box-shadow: inset 0 0 0 3px #701722, inset 0 0 0 4px rgba(243, 214, 117, .55), 0 14px 30px rgba(0, 0, 0, .5)
+    }
+
+    .ntag {
+      background: linear-gradient(#b0303d, #751320)
+    }
+
+    .rb {
+      color: #751824
+    }
+
+    /* ===== INTRO 5 ẢNH: khung vàng ánh kim, tia sáng xoay, ảnh nhún nhẹ ===== */
+    .pi-rays {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 130vmax;
+      height: 130vmax;
+      margin: -65vmax 0 0 -65vmax;
+      z-index: 1;
+      pointer-events: none;
+      opacity: .6;
+      background: repeating-conic-gradient(from 0deg, rgba(243, 214, 117, .12) 0 5deg, transparent 5deg 15deg);
+      -webkit-mask-image: radial-gradient(circle closest-side, #000 0, transparent 100%);
+      mask-image: radial-gradient(circle closest-side, #000 0, transparent 100%);
+      animation: piray 70s linear infinite;
+      will-change: transform
+    }
+
+    @keyframes piray {
+      to {
+        transform: rotate(360deg)
+      }
+    }
+
+    #board:before {
+      content: "";
+      position: absolute;
+      inset: -14% -16%;
+      border-radius: 50%;
+      z-index: -1;
+      pointer-events: none;
+      background: radial-gradient(closest-side, rgba(243, 214, 117, .34), rgba(243, 214, 117, .08) 65%, transparent);
+      animation: bgl 4.5s ease-in-out infinite
+    }
+
+    @keyframes bgl {
+      50% {
+        opacity: .55;
+        transform: scale(1.08)
+      }
+    }
+
+    .ph {
+      padding: 0;
+      overflow: hidden;
+      border-radius: 5px;
+      background: #3a0a12;
+      box-shadow: 0 18px 38px rgba(30, 3, 8, .6), 0 0 28px rgba(243, 214, 117, .3)
+    }
+
+    .ph:before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+      border: 5px solid;
+      border-radius: 5px;
+      border-image: linear-gradient(145deg, #fff4da, #f3d675 28%, #d4af37 52%, #aa7c11 76%, #f3d675) 1
+    }
+
+    .ph:after {
+      content: "";
+      position: absolute;
+      inset: 5px;
+      z-index: 3;
+      pointer-events: none;
+      border: 1px solid rgba(255, 244, 218, .5);
+      box-shadow: inset 0 0 22px rgba(30, 3, 8, .4)
+    }
+
+    .ph img {
+      border-radius: 0;
+      animation: kbz 9s ease-in-out infinite alternate
+    }
+
+    @keyframes kbz {
+      from {
+        transform: scale(1)
+      }
+
+      to {
+        transform: scale(1.1)
+      }
+    }
+
+    .ph.l {
+      transform: translateX(90px) rotate(3deg) scale(.94)
+    }
+
+    .ph.fl {
+      animation: phfl 5s ease-in-out infinite
+    }
+
+    @keyframes phfl {
+      50% {
+        translate: 0 -5px
+      }
+    }
+
+    .ci-particles span:nth-child(3n) {
+      width: 5px;
+      height: 5px
+    }
+
+    .ci-particles span:nth-child(5n) {
+      width: 2px;
+      height: 2px
+    }
+
+    .pi-h {
+      font: 700 clamp(.62rem, 3vw, .88rem) 'Cinzel', serif;
+      background: linear-gradient(90deg, #f3d675, #fff4da, #f3d675);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent
+    }
+
+    .pi-h:before,
+    .pi-h:after {
+      content: "✦";
+      margin: 0 .9em;
+      font-size: .8em
+    }
+
+    .pi-f {
+      font: 400 clamp(1.7rem, 8vw, 2.4rem) 'Great Vibes', cursive;
+      letter-spacing: .02em;
+      padding-left: 0;
+      text-transform: none;
+      color: #f3d675;
+      text-shadow: 0 0 20px rgba(243, 214, 117, .55)
+    }
+
+    #pi.pi-out {
+      opacity: 0;
+      transform: scale(1.05);
+      filter: blur(6px)
+    }
+
+    /* ===== DÊ ĐINH MÙI cầm lì xì ===== */
+    #goat {
+      top: 0;
+      width: clamp(190px, min(60vw, 86vh), 430px);
+      transform: translate3d(-130vw, 0, 0)
+    }
+
+    .ghead {
+      transform-box: view-box;
+      transform-origin: 252px 62px
+    }
+
+    #goat svg {
+      transition: transform .3s ease
+    }
+
+    #goat.back svg {
+      transform: scaleX(-1)
+    }
+
+    #goat.stand .lg,
+    #goat.stand .gbob {
+      animation: none
+    }
+
+    @keyframes gal {
+
+      0%,
+      100% {
+        transform: rotate(-28deg)
+      }
+
+      50% {
+        transform: rotate(28deg)
+      }
+    }
+
+    #carry {
+      position: fixed;
+      left: 0;
+      top: 0;
+      z-index: 145;
+      display: none;
+      pointer-events: none;
+      transform-origin: 50% 0;
+      will-change: transform
+    }
+
+    .liw:before,
+    .liw:after {
+      display: none
+    }
+
+    .liw.placed .li:not(.open) {
+      animation: flt 5s ease-in-out infinite
+    }
+
+    /* ===== SỬA: vệt sáng .sheen lúc chờ bị ló thành tam giác trắng ở góc ảnh ===== */
+    .sheen i {
+      transform: translateX(-300%) skewX(-16deg)
+    }
+
+    @keyframes shn2 {
+      from {
+        transform: translateX(-300%) skewX(-16deg)
+      }
+
+      to {
+        transform: translateX(440%) skewX(-16deg)
+      }
+    }
+
+    /* ===== DÊ GOM ẢNH: pi trong suốt, ảnh bay lên trên con dê ===== */
+    .ci-vignette,
+    .pi-rays,
+    .ci-particles {
+      transition: opacity .6s
+    }
+
+    #pi.gather {
+      z-index: 130;
+      background: transparent;
+      transition: none
+    }
+
+    #pi.gather .ci-vignette,
+    #pi.gather .pi-rays,
+    #pi.gather .ci-particles {
+      opacity: 0
+    }
+
+    #pi.gather #board:before {
+      animation: none;
+      opacity: 0
+    }
+
+    #fw {
+      z-index: 142
+    }
+
+    .gorb {
+      position: fixed;
+      width: 150px;
+      height: 150px;
+      margin: -75px 0 0 -75px;
+      border-radius: 50%;
+      z-index: 146;
+      pointer-events: none;
+      opacity: 0;
+      transform: scale(.3);
+      transition: opacity .4s ease, transform .6s cubic-bezier(.2, .8, .2, 1);
+      background: radial-gradient(circle, #fff 0, rgba(255, 244, 218, .95) 14%, rgba(243, 214, 117, .55) 38%, rgba(212, 175, 55, .18) 60%, transparent 72%)
+    }
+
+    .arr {
+      position: fixed;
+      width: 34px;
+      height: 34px;
+      margin: -17px 0 0 -17px;
+      border-radius: 50%;
+      z-index: 147;
+      pointer-events: none;
+      border: 2px solid rgba(255, 244, 218, .95);
+      box-shadow: 0 0 14px rgba(243, 214, 117, .8);
+      animation: arrr .65s ease-out forwards
+    }
+
+    @keyframes arrr {
+      from {
+        transform: scale(.3);
+        opacity: 1
+      }
+
+      to {
+        transform: scale(3.2);
+        opacity: 0
+      }
+    }
+
+    .poof {
+      position: fixed;
+      width: 30px;
+      height: 30px;
+      margin: -15px 0 0 -15px;
+      border-radius: 50%;
+      z-index: 147;
+      pointer-events: none;
+      background: radial-gradient(circle, #fff 0, #fff4da 25%, rgba(243, 214, 117, .55) 55%, transparent 72%);
+      animation: poofa .75s ease-out forwards
+    }
+
+    .poof:after {
+      content: "";
+      position: absolute;
+      inset: -4px;
+      border-radius: 50%;
+      border: 2px solid rgba(255, 244, 218, .9);
+      animation: poofr .75s ease-out forwards
+    }
+
+    @keyframes poofa {
+      0% {
+        transform: scale(.2);
+        opacity: 1
+      }
+
+      60% {
+        opacity: .9
+      }
+
+      100% {
+        transform: scale(7);
+        opacity: 0
+      }
+    }
+
+    @keyframes poofr {
+      to {
+        transform: scale(1.7);
+        opacity: 0
+      }
+    }
+
+    /* ===== PORT TỪ THIỆP CŨ: khung thiệp + logo theo cỡ màn hình ===== */
+    #card {
+      padding: calc(8px + env(safe-area-inset-top)) 8px calc(8px + env(safe-area-inset-bottom))
+    }
+
+    .cf {
+      width: 100%;
+      height: auto;
+      max-width: 480px;
+      max-height: 92vh
+    }
+
+    #scroll {
+      height: 100%;
+      max-height: 92vh
+    }
+
+    @media (min-width:640px) {
+      #card {
+        padding: calc(24px + env(safe-area-inset-top)) 16px calc(24px + env(safe-area-inset-bottom))
+      }
+
+      .cf {
+        max-width: 560px
+      }
+    }
+
+    @media (max-width:520px) {
+      #logo-stage {
+        width: min(86vw, 70vh, 560px)
+      }
+    }
+
+    @media (max-height:500px) and (orientation:landscape) {
+      #logo-stage {
+        width: min(68vh, 52vw, 420px)
+      }
+    }
+
+    /* ===== CÂU ĐỐI: cuộn trục thả xuống + font serif vàng kim ===== */
+    .cdui {
+      --H: min(70vh, 520px);
+      display: block;
+      height: 0;
+      overflow: hidden;
+      transform: none;
+      opacity: 0;
+      border-radius: 3px 3px 7px 7px
+    }
+
+    .cdui:before {
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 11px;
+      border-radius: 0;
+      z-index: 3;
+      box-shadow: 0 3px 6px rgba(0, 0, 0, .4)
+    }
+
+    .cdui:after {
+      content: "";
+      position: absolute;
+      top: auto;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      width: auto;
+      height: 12px;
+      margin: 0;
+      border-radius: 0 0 7px 7px;
+      z-index: 3;
+      background: linear-gradient(#fff4da, #d4af37 55%, #8a620f);
+      box-shadow: 0 -3px 7px rgba(0, 0, 0, .4)
+    }
+
+    .cdui span {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 22px;
+      height: calc(var(--H) - 44px)
+    }
+
+    .cdui span b {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      line-height: 1.36
+    }
+
+    #cover.go .cdui {
+      animation: cdRoll 1.8s cubic-bezier(.32, .72, .22, 1) both
+    }
+
+    #cover.go .cdui.r {
+      animation: none
+    }
+
+    #cover.go2 .cdui.r {
+      animation: cdRoll 1.8s cubic-bezier(.32, .72, .22, 1) both;
+      animation-delay: 0s
+    }
+
+    @keyframes cdRoll {
+      0% {
+        opacity: 1;
+        height: 0
+      }
+
+      80% {
+        height: calc(var(--H)*1.02)
+      }
+
+      100% {
+        opacity: 1;
+        height: var(--H)
+      }
+    }
+
+    #carry .shine,
+    #cover:not(.ready) .li .shine {
+      animation: none !important
+    }
+  </style>
+  <script>
+    (function () {
+      var opts = { passive: false };
+      var stop = function (e) { e.preventDefault(); };
+
+      // Điện thoại: chặn pinch 2 ngón (mọi hướng) + gesture của iOS Safari
+      ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (t) {
+        document.addEventListener(t, stop, opts);
+      });
+      document.addEventListener('touchmove', function (e) {
+        if (e.touches.length > 1) e.preventDefault();
+      }, opts);
+
+      // Chặn double-tap zoom
+      var lastTap = 0;
+      document.addEventListener('touchend', function (e) {
+        var now = Date.now();
+        if (now - lastTap < 300) e.preventDefault();
+        lastTap = now;
+      }, opts);
+
+      // Laptop: Ctrl/Cmd + lăn chuột, pinch touchpad (cả vào lẫn ra)
+      window.addEventListener('wheel', function (e) {
+        if (e.ctrlKey || e.metaKey) e.preventDefault();
+      }, opts);
+
+      // Laptop: Ctrl/Cmd + '+', '-', '=', '0'
+      window.addEventListener('keydown', function (e) {
+        if (!(e.ctrlKey || e.metaKey)) return;
+        var k = e.key, c = e.code;
+        if (k === '+' || k === '-' || k === '=' || k === '0' ||
+          c === 'NumpadAdd' || c === 'NumpadSubtract' || c === 'Equal' || c === 'Minus' || c === 'Digit0' || c === 'Numpad0') {
+          e.preventDefault();
+        }
+      }, true);
+    })();
+  </script>
+</head>
+
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="gg3" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="100" y2="100">
+        <stop offset="0" stop-color="#fff4da" />
+        <stop offset=".4" stop-color="#f3d675" />
+        <stop offset=".75" stop-color="#d4af37" />
+        <stop offset="1" stop-color="#9a6f14" />
+      </linearGradient>
+      <symbol id="goath" viewBox="0 0 100 100">
+        <g fill="url(#gg3)">
+          <path d="M44 38C34 18 14 10 4 16 20 18 30 30 36 46Z" />
+          <path d="M56 36C52 14 36 2 22 4 38 10 46 24 48 44Z" />
+          <path d="M40 50L18 50 34 62Z" />
+          <path d="M36 44C44 32 62 30 76 38 90 46 96 60 92 70 88 78 76 80 68 75 62 86 52 90 44 86 34 80 30 62 36 44Z" />
+          <path d="M76 76L70 98 86 80Z" />
+        </g>
+        <ellipse cx="70" cy="52" rx="3" ry="2.4" fill="#8f0e1a" />
+      </symbol>
+    </defs>
+  </svg>
+
+  <audio id="intro-bg-audio" preload="auto">
+    <source src="intro-full.mp3" type="audio/mpeg">
+  </audio>
+  <audio id="custom-bg-audio" loop preload="auto">
+    <source src="thanhxuan.mp3" type="audio/mpeg">
+  </audio>
+  <audio id="phao-audio" preload="auto">
+    <source src="phao.mp3" type="audio/mpeg">
+  </audio>
+
+  <div id="tap" class="fx">
+    <div><b>CHẠM ĐỂ BẮT ĐẦU</b></div>
+  </div>
+
+  <div id="logo-intro" class="fx hidden"
+    style="display:flex;align-items:center;justify-content:center;z-index:120;overflow:hidden">
+    <div class="ci-vignette"></div>
+    <div class="ci-glow"></div>
+    <canvas id="logo-particles"></canvas>
+    <div id="logo-light-layer">
+      <div id="logo-glow-core"></div>
+    </div>
+    <div id="logo-stage">
+      <div id="logo-wrap">
+        <div id="logo-glow-shape"></div><canvas id="logo-assembly"></canvas>
+        <img id="logo-final" src="logo-th.png" alt="T and H gold monogram logo">
+        <div id="logo-sweep"></div>
+        <div id="logo-flash"></div>
+      </div>
+    </div>
+    <div id="li-flash" class="flash"></div>
+  </div>
+
+  <div id="pi" class="fx hidden">
+    <div class="ci-vignette"></div>
+    <div class="pi-rays"></div>
+    <div class="ci-particles" id="ci-particles"></div>
+    <div id="board">
+      <div class="ph v" id="v1"><img src="SP26.jpg" alt="" onerror="this.style.visibility='hidden'"></div>
+      <div class="ph v" id="v2"><img src="SU26.JPG" alt="" onerror="this.style.visibility='hidden'"></div>
+      <div class="ph l" id="l1"><img src="intro1.jpg" alt="" onerror="this.style.visibility='hidden'"></div>
+      <div class="ph l" id="l2"><img src="top3.jpg" alt="" onerror="this.style.visibility='hidden'"></div>
+      <div class="ph l" id="l3"><img src="intro3.jpg" alt="" onerror="this.style.visibility='hidden'"></div>
+      <div class="sheen" id="sheen"><i></i></div>
+    </div>
+  </div>
+  <div id="goat" aria-hidden="true"><svg viewBox="0 0 320 200">
+      <defs>
+        <linearGradient id="gg2" gradientUnits="userSpaceOnUse" x1="60" y1="20" x2="300" y2="150">
+          <stop offset="0" stop-color="#fff4da" />
+          <stop offset=".35" stop-color="#f3d675" />
+          <stop offset=".7" stop-color="#d4af37" />
+          <stop offset="1" stop-color="#9a6f14" />
+        </linearGradient>
+        <path id="lgp" d="M-9 -6L9 -6C8 20 6 34 5 46L4 60-4 60-5 46C-6 34-8 20-9 -6Z" />
+        <path id="hfp" d="M-5 58L5 58 8 68-8 68Z" />
+      </defs>
+      <g class="gbob">
+        <g transform="translate(122 118)">
+          <g class="lg l2">
+            <use href="#lgp" fill="#b8942a" />
+            <use href="#hfp" fill="#6b4a0a" />
+          </g>
+        </g>
+        <g transform="translate(198 118)">
+          <g class="lg l3">
+            <use href="#lgp" fill="#b8942a" />
+            <use href="#hfp" fill="#6b4a0a" />
+          </g>
+        </g>
+        <path d="M74 86C60 74 52 62 56 48 64 58 74 68 84 80Z" fill="url(#gg2)" />
+        <path d="M70 92C70 70 108 62 150 64 196 66 226 70 238 90 244 110 228 128 198 130L112 130C84 130 70 114 70 92Z"
+          fill="url(#gg2)" />
+        <ellipse cx="156" cy="118" rx="62" ry="9" fill="#fff4da" opacity=".3" />
+        <path d="M112 92C122 80 146 80 156 92" fill="none" stroke="#8a620f" stroke-width="2.4" stroke-linecap="round"
+          opacity=".35" />
+        <g class="gscarf">
+          <path
+            d="M222 88C200 100 182 94 160 106 142 116 130 110 108 122L112 133C134 124 146 130 166 120 184 110 204 116 232 104Z"
+            fill="#c43340" stroke="#f3d675" stroke-width="1.2" />
+        </g>
+        <path d="M204 80C220 60 238 48 256 46L270 74C258 90 250 106 242 122L212 124Z" fill="url(#gg2)" />
+        <path d="M212 86C230 98 252 100 268 90L264 104C248 114 228 110 208 98Z" fill="#c43340" stroke="#f3d675"
+          stroke-width="1.2" />
+        <g class="ghead">
+          <path d="M262 38C266 14 246 0 222 2 238 8 246 20 246 42Z" fill="url(#gg2)" stroke="#8a620f"
+            stroke-width=".8" />
+          <path d="M246 32L257 30M247 21L255 18" stroke="#8a620f" stroke-width="1.3" opacity=".55"
+            stroke-linecap="round" />
+          <path d="M256 44C238 44 226 52 218 66 236 68 252 60 264 52Z" fill="#c09a2c" stroke="#8a620f"
+            stroke-width=".8" />
+          <path
+            d="M250 40C256 28 276 26 290 36 302 44 312 54 312 62 312 70 304 74 296 72 290 78 280 82 270 80 258 78 250 64 250 40Z"
+            fill="url(#gg2)" />
+          <path d="M262 62C272 70 286 72 296 68" stroke="#8a620f" stroke-width="1.4" fill="none" opacity=".35"
+            stroke-linecap="round" />
+          <path d="M288 78L282 104C294 96 300 86 300 74Z" fill="#fff4da" stroke="#d4af37" stroke-width=".8" />
+          <circle cx="283" cy="48" r="3.4" fill="#5a0610" />
+          <circle cx="284.2" cy="46.8" r="1.1" fill="#fff" />
+          <circle cx="306" cy="60" r="1.8" fill="#8f0e1a" />
+          <path d="M294 70C299 70 303 68 307 66" stroke="#8f0e1a" stroke-width="1.5" fill="none"
+            stroke-linecap="round" />
+          <g transform="translate(262 40)" fill="#f7c948">
+            <ellipse cy="-5" rx="3.4" ry="5" />
+            <ellipse cy="-5" rx="3.4" ry="5" transform="rotate(72)" />
+            <ellipse cy="-5" rx="3.4" ry="5" transform="rotate(144)" />
+            <ellipse cy="-5" rx="3.4" ry="5" transform="rotate(216)" />
+            <ellipse cy="-5" rx="3.4" ry="5" transform="rotate(288)" />
+            <circle r="2.2" fill="#c43340" />
+          </g>
+        </g>
+        <g transform="translate(94 118)">
+          <g class="lg l1">
+            <use href="#lgp" fill="url(#gg2)" />
+            <use href="#hfp" fill="#8a620f" />
+          </g>
+        </g>
+        <g transform="translate(222 118)">
+          <g class="lg l4">
+            <use href="#lgp" fill="url(#gg2)" />
+            <use href="#hfp" fill="#8a620f" />
+          </g>
+        </g>
+      </g>
+    </svg></div>
+  <div id="carry" aria-hidden="true"></div>
+  <canvas id="fw"></canvas>
+
+  <section id="cover" class="fx hidden">
+    <div class="cdui l"><span
+        style="--n:19.1"><b>A</b><b>N</b><u></u><b>K</b><b>H</b><b>A</b><b>N</b><b>G</b><u></u><b>T</b><b>H</b><b>Ị</b><b>N</b><b>H</b><u></u><b>V</b><b>Ư</b><b>Ợ</b><b>N</b><b>G</b></span>
+    </div>
+    <div class="cdui r"><span
+        style="--n:15.1"><b>P</b><b>H</b><b>Ú</b><b>C</b><u></u><b>L</b><b>Ộ</b><b>C</b><u></u><b>Đ</b><b>Ầ</b><b>Y</b><u></u><b>N</b><b>H</b><b>À</b></span>
+    </div>
+    <div class="cv-h">
+      <img src="Logo_FPT_Education.png" alt="FPT Education">
+      <div class="script">Thiệp Mời Xuân</div>
+      <h1 class="hv gt">LỄ TÔN VINH TOP 100<br>SINH VIÊN XUẤT SẮC</h1>
+      <p>HỌC KỲ FALL 2026</p>
+    </div>
+    <div class="liw">
+      <div class="li" id="li" onclick="openLi()">
+        <svg class="df" aria-hidden="true">
+          <defs>
+            <linearGradient id="gg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="240" y2="390">
+              <stop offset="0" stop-color="#fff4da" />
+              <stop offset=".3" stop-color="#f3d675" />
+              <stop offset=".62" stop-color="#d4af37" />
+              <stop offset="1" stop-color="#9a6f14" />
+            </linearGradient>
+            <linearGradient id="gs" gradientUnits="userSpaceOnUse" x1="8" y1="8" x2="72" y2="72">
+              <stop offset="0" stop-color="#fff4da" />
+              <stop offset=".4" stop-color="#f3d675" />
+              <stop offset="1" stop-color="#9a6f14" />
+            </linearGradient>
+            <linearGradient id="pg" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#c8141f" />
+              <stop offset=".55" stop-color="#8f0e1a" />
+              <stop offset="1" stop-color="#560811" />
+            </linearGradient>
+            <linearGradient id="fg" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#e5303c" />
+              <stop offset=".6" stop-color="#b3161f" />
+              <stop offset="1" stop-color="#8a0e19" />
+            </linearGradient>
+            <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#3a0409" />
+              <stop offset="1" stop-color="#6b0b15" />
+            </linearGradient>
+            <radialGradient id="hl" cx=".5" cy=".28" r=".7">
+              <stop offset="0" stop-color="#ff6a63" stop-opacity=".28" />
+              <stop offset="1" stop-color="#ff6a63" stop-opacity="0" />
+            </radialGradient>
+            <symbol id="mai" viewBox="-12 -12 24 24">
+              <g fill="rgba(244,176,192,.16)" stroke="#f3d675" stroke-width=".8">
+                <ellipse cy="-5.6" rx="3.7" ry="5.2" />
+                <ellipse cy="-5.6" rx="3.7" ry="5.2" transform="rotate(72)" />
+                <ellipse cy="-5.6" rx="3.7" ry="5.2" transform="rotate(144)" />
+                <ellipse cy="-5.6" rx="3.7" ry="5.2" transform="rotate(216)" />
+                <ellipse cy="-5.6" rx="3.7" ry="5.2" transform="rotate(288)" />
+              </g>
+              <circle r="2" fill="#f7c948" />
+            </symbol>
+          </defs>
+        </svg>
+        <div class="bk"><svg viewBox="0 0 240 390" aria-hidden="true">
+            <rect width="240" height="390" rx="14" fill="url(#bg)" />
+            <path d="M0 14Q0 0 14 0H226Q240 0 240 14V172H0Z" fill="#000" opacity=".28" />
+          </svg></div>
+        <div class="sheet"><b class="hv">Kính mời</b><em class="guest-name-text">Quý Khách Mời</em><i>FALL 2026</i>
+        </div>
+        <div class="pk"><svg viewBox="0 0 240 390" aria-hidden="true">
+            <path d="M0 20L120 172 240 20V376Q240 390 226 390H14Q0 390 0 376Z" fill="url(#pg)" />
+            <path d="M0 20L120 172 240 20V376Q240 390 226 390H14Q0 390 0 376Z" fill="url(#hl)" />
+            <g fill="none" stroke="#f3d675" stroke-width=".8" opacity=".2">
+              <circle cx="120" cy="396" r="56" />
+              <circle cx="120" cy="396" r="80" />
+              <circle cx="120" cy="396" r="104" />
+              <circle cx="120" cy="396" r="128" />
+            </g>
+            <path d="M8 22L120 160 232 22V376Q232 382 226 382H14Q8 382 8 376Z" fill="none" stroke="url(#gg)"
+              stroke-width="1.8" />
+            <path d="M15 31L120 154 225 31V371Q225 375 221 375H19Q15 375 15 371Z" fill="none" stroke="#f3d675"
+              stroke-width=".5" opacity=".55" />
+            <text x="120" y="226" text-anchor="middle" font-family="Cormorant Garamond,serif" font-weight="700"
+              font-size="13" letter-spacing="5" fill="#fdecb2">LỄ TÔN VINH</text>
+            <text x="120" y="268" text-anchor="middle" font-family="Cinzel,serif" font-weight="900" font-size="35"
+              fill="url(#gg)">TOP 100</text>
+
+            <text x="120" y="308" text-anchor="middle" font-family="Cormorant Garamond,serif" font-weight="700"
+              font-size="11" letter-spacing="3" fill="#fdecb2">SINH VIÊN XUẤT SẮC</text>
+            <text x="120" y="327" text-anchor="middle" font-family="Montserrat,sans-serif" font-weight="600"
+              font-size="7.5" letter-spacing="5" fill="#f3d675">FALL 2026</text>
+            <use href="#mai" x="22" y="338" width="30" height="30" />
+            <use href="#mai" x="188" y="338" width="30" height="30" />
+            <use href="#mai" x="17" y="316" width="16" height="16" />
+            <use href="#mai" x="207" y="316" width="16" height="16" />
+          </svg></div>
+        <div class="flap"><svg viewBox="0 0 240 172" aria-hidden="true">
+            <path d="M0 14Q0 0 14 0H226Q240 0 240 14V20L120 172 0 20Z" fill="url(#fg)" />
+            <path d="M0 14Q0 0 14 0H226Q240 0 240 14V20L120 172 0 20Z" fill="url(#hl)" />
+            <path d="M9 9H231V21L120 158 9 21Z" fill="none" stroke="url(#gg)" stroke-width="1.8" />
+            <path d="M16 15H224V24L120 148 16 24Z" fill="none" stroke="#f3d675" stroke-width=".5" opacity=".55" />
+            <use href="#mai" x="24" y="22" width="26" height="26" />
+            <use href="#mai" x="190" y="22" width="26" height="26" />
+            <use href="#mai" x="102" y="30" width="36" height="36" />
+          </svg></div>
+        <div class="seal"><svg viewBox="0 0 80 80" aria-hidden="true">
+            <circle cx="40" cy="40" r="38" fill="url(#gs)" />
+            <circle cx="40" cy="40" r="38" fill="none" stroke="#7a5409" stroke-width=".8" />
+            <circle cx="40" cy="40" r="31" fill="none" stroke="#7d0c18" stroke-width="1" stroke-dasharray="2 2.2" />
+            <circle cx="40" cy="40" r="26" fill="#a3121f" />
+            <circle cx="40" cy="40" r="26" fill="none" stroke="#f3d675" stroke-width=".8" />
+            <text x="40" y="33" text-anchor="middle" font-family="Cinzel,serif" font-weight="800" font-size="8"
+              letter-spacing="1.5" fill="#fdecb2">FPTU</text>
+            <text x="40" y="51" text-anchor="middle" font-family="Cormorant Garamond,serif" font-weight="700"
+              font-size="18" fill="#f3d675">LỘC</text>
+          </svg></div>
+        <div class="shn"><span class="shine"></span></div>
+      </div>
+    </div>
+    <div class="hint">Chạm vào bao lì xì để mở</div>
+  </section>
+
+  <section id="card" class="fx">
+    <div class="cf">
+      <button class="ctl" onclick="closeCard()" title="Gấp thiệp lại">✕</button>
+      <div id="scroll">
+        <header class="nh">
+          <img src="Logo_FPT_Education.png" alt="FPT Education">
+          <div class="rb">XUÂN ĐINH MÙI 2027</div>
+          <h2 class="hv gt"
+            style="font-size:clamp(1.25rem,5.8vw,1.8rem);letter-spacing:.06em;line-height:1.28;margin-top:10px">LỄ TÔN
+            VINH TOP 100<br>SINH VIÊN XUẤT SẮC</h2>
+          <div class="nfall">HỌC KỲ FALL 2026</div>
+          <div class="dvg"><svg viewBox="0 0 100 100">
+              <use href="#goath" />
+            </svg></div>
+        </header>
+        <div class="cb">
+          <div class="rl">
+            <div class="nsec">Trân trọng kính mời</div>
+            <div class="ng">
+              <h3 class="script guest-name-text">Quý Khách Mời</h3>
+            </div>
+            <p class="nsub">Đến dự buổi Lễ tôn vinh của Trường Đại học FPT TP.HCM cùng không khí xuân ấm áp, rộn ràng
+            </p>
+          </div>
+
+          <div class="rl">
+            <div class="nsec">About me</div>
+            <div class="np"><img src="hao.jpg" alt="Student" onerror="this.style.visibility='hidden'"><span
+                class="ntag">TOP 100</span></div>
+            <h4 class="nn">PHẠM NGUYỄN THIỆN HẢO</h4>
+            <div class="nm2">Major: Software Engineering</div>
+            <div class="nbs">
+              <span class="nb hl">Top 100 Students With Outstanding Academic Achievement Fall 2026</span>
+              <span class="nb">Top 5 Engineering Students With Outstanding Academic Achievement Summer 2026</span>
+              <span class="nb">Top 100 Students With Outstanding Academic Achievement Spring 2026</span>
+              <span class="nb">Excellent Student Fall 2025</span>
+            </div>
+          </div>
+
+          <div class="rl">
+            <div class="nsec">Khoảnh khắc đáng nhớ</div>
+            <div class="gg2">
+              <div class="gp2 v"><img src="SP26.jpg" alt="" onerror="this.style.display='none'"><span class="gc">Top 100
+                  Spring 2026</span></div>
+              <div class="gp2 v"><img src="SU26.JPG" alt="" onerror="this.style.display='none'"><span class="gc">Top 5
+                  Summer 2026</span></div>
+              <div class="gp2 w"><img src="traogiai5.JPG" alt="" onerror="this.style.display='none'"><span
+                  class="gc">Trao giải Top 5 Summer 2026</span></div>
+            </div>
+          </div>
+
+          <div class="rl">
+            <div class="nsec">Đếm ngược tới Lễ tôn vinh</div>
+            <div class="cd2">
+              <div><span id="cd-days">00</span><small>Ngày</small></div>
+              <div><span id="cd-hours">00</span><small>Giờ</small></div>
+              <div><span id="cd-mins">00</span><small>Phút</small></div>
+              <div><span id="cd-secs">00</span><small>Giây</small></div>
+            </div>
+          </div>
+
+          <div class="rl">
+            <div class="nsec">Thời gian</div>
+            <div class="nrow">
+              <div class="cal2"><b>01/2027</b><strong>22</strong><small>Thứ Sáu</small></div>
+              <div class="ntm">
+                <div class="nt">17:00<em>Đón khách</em></div>
+                <div class="nt">17:30<em>Chương trình chính</em></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="rl">
+            <div class="nsec">Địa điểm tổ chức</div>
+            <div class="nv gt">NHÀ VĂN HÓA SINH VIÊN</div>
+            <p class="na">01 Lưu Hữu Phước, Khu phố Tân Lập, Phường Đông Hòa, TP.HCM</p>
+            <a class="nbtn" target="_blank" rel="noopener"
+              href="https://www.google.com/maps/place/Nh%C3%A0+V%C4%83n+h%C3%B3a+Sinh+vi%C3%AAn+TP.HCM/@10.8751365,106.7981484,17z"><svg
+                viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor">
+                <path
+                  d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.500a2.500 2.500 0 0 1 0 5z" />
+              </svg><span>Xem Bản Đồ Chỉ Đường</span></a>
+          </div>
+
+          <div class="rl ne">
+            <div class="dvg"><svg viewBox="0 0 100 100">
+                <use href="#goath" />
+              </svg></div>
+            <div class="script gt" style="font-size:clamp(1.9rem,9vw,2.6rem);margin-top:12px">Hân hạnh được đón tiếp!
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script>
+    let logoStarted = false;
+    let logoTlStarted = false;
+    let logoTransitioned = false;
+    let logoTl = null;
+    let logoRaf = 0;
+    let logoDust = [];
+    let assemblyProgress = 0;
+    let logoDpr = Math.min(window.devicePixelRatio || 1, 1.5);
+
+    // Phát nhạc GỘP (logo + intro trong 1 file) NGAY TỪ ĐẦU, đúng lúc
+    // người dùng chạm "Chạm để mở thiệp". Nhạc sẽ tự chạy liền 1 mạch
+    // xuyên suốt cả đoạn logo lẫn đoạn 3 ảnh cinematic phía sau, không
+    // bị cắt/đổi file giữa chừng nữa. Nếu trình duyệt chặn lần play()
+    // đầu tiên (autoplay policy), chờ đúng 1 lần chạm/click kế tiếp để
+    // phát lại từ đúng vị trí đang dở dang.
+    function logoEaseOutCubic(t) {
+      return 1 - Math.pow(1 - t, 3);
+    }
+
+    function initLogoBgParticles() {
+      const canvas = document.getElementById('logo-particles');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const isSmall = window.innerWidth < 640;
+      const lowPower = isSmall || (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 4);
+      const count = reduceMotion ? 0 : (lowPower ? 42 : 95);
+      const particles = [];
+
+      function resize() {
+        canvas.width = window.innerWidth * logoDpr;
+        canvas.height = window.innerHeight * logoDpr;
+        canvas.style.width = window.innerWidth + 'px';
+        canvas.style.height = window.innerHeight + 'px';
+        ctx.setTransform(logoDpr, 0, 0, logoDpr, 0, 0);
+      }
+      resize();
+      window.addEventListener('resize', resize);
+
+      for (let i = 0; i < count; i++) {
+        particles.push({
+          x: Math.random() * window.innerWidth,
+          y: Math.random() * window.innerHeight,
+          r: Math.random() * 1.4 + 0.3,
+          vx: (Math.random() - 0.5) * 0.06,
+          vy: -Math.random() * 0.09 - 0.02,
+          a: Math.random() * 0.5 + 0.15,
+          tw: Math.random() * Math.PI * 2
+        });
+      }
+
+      function draw() {
+        if (logoTransitioned) return;
+        ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+        for (let i = 0; i < particles.length; i++) {
+          const p = particles[i];
+          p.x += p.vx;
+          p.y += p.vy;
+          p.tw += 0.02;
+          if (p.y < -10) {
+            p.y = window.innerHeight + 10;
+            p.x = Math.random() * window.innerWidth;
+          }
+          if (p.x < -10) p.x = window.innerWidth + 10;
+          if (p.x > window.innerWidth + 10) p.x = -10;
+          const flicker = (Math.sin(p.tw) + 1) / 2;
+          const alpha = p.a * (0.55 + flicker * 0.45);
+          ctx.beginPath();
+          ctx.fillStyle = 'rgba(232,203,140,' + alpha.toFixed(3) + ')';
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        logoRaf = requestAnimationFrame(draw);
+      }
+      logoRaf = requestAnimationFrame(draw);
+      requestAnimationFrame(function () { canvas.classList.add('on'); });
+    }
+
+    function stopLogoParticles() {
+      if (logoRaf) cancelAnimationFrame(logoRaf);
+      logoRaf = 0;
+    }
+
+    function buildLogoDust(img) {
+      const isSmall = window.innerWidth < 640;
+      const lowPower = isSmall || (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 4);
+      const SAMPLE = lowPower ? 150 : 220;
+      const off = document.createElement('canvas');
+      off.width = SAMPLE;
+      off.height = SAMPLE;
+      const octx = off.getContext('2d');
+      const scale = Math.min(SAMPLE / img.naturalWidth, SAMPLE / img.naturalHeight);
+      const dw = img.naturalWidth * scale;
+      const dh = img.naturalHeight * scale;
+      const dx = (SAMPLE - dw) / 2;
+      const dy = (SAMPLE - dh) / 2;
+      octx.drawImage(img, dx, dy, dw, dh);
+      let data;
+      try { data = octx.getImageData(0, 0, SAMPLE, SAMPLE).data; }
+      catch (e) {
+        // Thường xảy ra khi mở file trực tiếp bằng file:// (canvas bị "tainted"
+        // bởi CORS) — chạy qua 1 local server (vd: python3 -m http.server) hoặc
+        // upload lên hosting thật để hiệu ứng hạt điểm ảnh hoạt động.
+        console.warn('[logo-intro] Không đọc được pixel logo (có thể do mở file:// thay vì qua server):', e);
+        return [];
+      }
+
+      const pts = [];
+      const step = 2;
+      for (let y = 0; y < SAMPLE; y += step) {
+        for (let x = 0; x < SAMPLE; x += step) {
+          const idx = (y * SAMPLE + x) * 4;
+          const a = data[idx + 3];
+          if (a > 60) {
+            pts.push({
+              nx: x / SAMPLE, ny: y / SAMPLE,
+              r: data[idx], g: data[idx + 1], b: data[idx + 2], a: a / 255
+            });
+          }
+        }
+      }
+      for (let i = pts.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        const t = pts[i]; pts[i] = pts[j]; pts[j] = t;
+      }
+      const target = lowPower ? 1100 : 2600;
+      return pts.length > target ? pts.slice(0, target) : pts;
+    }
+
+    function prepLogoDust() {
+      logoDust.forEach(function (p) {
+        const angle = Math.random() * Math.PI * 2;
+        const dist = 0.55 + Math.random() * 0.9;
+        p.sx = 0.5 + Math.cos(angle) * dist;
+        p.sy = 0.5 + Math.sin(angle) * dist;
+        p.delay = Math.random() * 0.5;
+        p.curl = (Math.random() - 0.5) * 40;
+      });
+    }
+
+    function resizeLogoAssembly() {
+      const logoWrap = document.getElementById('logo-wrap');
+      const assemblyCanvas = document.getElementById('logo-assembly');
+      if (!logoWrap || !assemblyCanvas) return;
+      const rect = logoWrap.getBoundingClientRect();
+      assemblyCanvas.width = Math.max(1, rect.width * logoDpr);
+      assemblyCanvas.height = Math.max(1, rect.height * logoDpr);
+      const actx = assemblyCanvas.getContext('2d');
+      actx.setTransform(logoDpr, 0, 0, logoDpr, 0, 0);
+    }
+
+    function drawLogoAssembly() {
+      const logoWrap = document.getElementById('logo-wrap');
+      const assemblyCanvas = document.getElementById('logo-assembly');
+      if (!logoWrap || !assemblyCanvas || !logoDust.length) return;
+      const actx = assemblyCanvas.getContext('2d');
+      const rect = logoWrap.getBoundingClientRect();
+      const w = rect.width, h = rect.height;
+      const isSmall = window.innerWidth < 640;
+      const lowPower = isSmall || (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 4);
+      actx.clearRect(0, 0, w, h);
+      actx.globalCompositeOperation = 'lighter';
+      for (let i = 0; i < logoDust.length; i++) {
+        const p = logoDust[i];
+        const local = Math.min(1, Math.max(0, (assemblyProgress - p.delay) / (1 - p.delay)));
+        const eased = logoEaseOutCubic(local);
+        const tx = p.nx * w, ty = p.ny * h;
+        const sx = p.sx * w, sy = p.sy * h;
+        const curl = Math.sin(eased * Math.PI) * (1 - eased) * p.curl;
+        const px = sx + (tx - sx) * eased + curl;
+        const py = sy + (ty - sy) * eased;
+        const alpha = Math.min(1, eased * 1.3) * p.a;
+        if (alpha <= 0.01) continue;
+        const rad = (lowPower ? 1.1 : 1.5) * (0.7 + eased * 0.5);
+        actx.beginPath();
+        actx.fillStyle = 'rgba(' + p.r + ',' + p.g + ',' + p.b + ',' + alpha.toFixed(3) + ')';
+        actx.arc(px, py, rad, 0, Math.PI * 2);
+        actx.fill();
+      }
+      actx.globalCompositeOperation = 'source-over';
+    }
+
+    function setLogoFinalState() {
+      assemblyProgress = 1;
+      drawLogoAssembly();
+      const finalImg = document.getElementById('logo-final');
+      const assemblyCanvas = document.getElementById('logo-assembly');
+      const glowShape = document.getElementById('logo-glow-shape');
+      const glowCore = document.getElementById('logo-glow-core');
+      const sweepOverlay = document.getElementById('logo-sweep');
+      const flashLayer = document.getElementById('logo-flash');
+      if (finalImg) finalImg.style.opacity = 1;
+      if (assemblyCanvas) assemblyCanvas.style.opacity = 0;
+      if (glowShape) {
+        glowShape.style.opacity = 0.8;
+        glowShape.style.transform = 'scale(1)';
+      }
+      if (glowCore) {
+        glowCore.style.opacity = 0.7;
+        glowCore.style.transform = 'translate(-50%, -50%) scale(1)';
+      }
+      if (sweepOverlay) sweepOverlay.style.opacity = 0;
+      if (flashLayer) flashLayer.style.opacity = 0;
+    }
+
+    function logoBreathingLoop() {
+      if (!window.gsap) return;
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const glowCore = document.getElementById('logo-glow-core');
+      const glowShape = document.getElementById('logo-glow-shape');
+      if (glowCore) gsap.to(glowCore, { opacity: 0.55, scale: 0.92, duration: 3.6, ease: 'sine.inOut', repeat: -1, yoyo: true });
+      if (glowShape) gsap.to(glowShape, { opacity: 0.62, duration: 4.2, ease: 'sine.inOut', repeat: -1, yoyo: true });
+    }
+
+    function buildLogoTimeline() {
+      if (logoTlStarted) return;
+      logoTlStarted = true;
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduceMotion || !window.gsap) {
+        setLogoFinalState();
+        setTimeout(transitionFromLogoToPhotos, 1800);
+        return;
+      }
+
+      const glowCore = document.getElementById('logo-glow-core');
+      const glowShape = document.getElementById('logo-glow-shape');
+      const finalImg = document.getElementById('logo-final');
+      const assemblyCanvas = document.getElementById('logo-assembly');
+      const sweepOverlay = document.getElementById('logo-sweep');
+      const flashLayer = document.getElementById('logo-flash');
+
+      gsap.set(glowCore, { xPercent: -50, yPercent: -50, scale: 0.3, opacity: 0 });
+
+      const dustProxy = { t: 0 };
+      logoTl = gsap.timeline({
+        defaults: { ease: 'power2.inOut' },
+        onComplete: function () {
+          // Chuyển cảnh gần như ngay sau khi quét sáng xong (~7.9s),
+          // chỉ giữ lại 1 khoảng ngắn để mắt kịp nhận logo hoàn chỉnh.
+          setTimeout(transitionFromLogoToPhotos, 350);
+        }
+      });
+
+      // Đã rút ngắn khoảng chờ ban đầu (trước đây glow phải sáng lên
+      // gần 2s người xem mới thấy điểm ảnh logo bắt đầu kết tụ) —
+      // giờ hạt bụi bắt đầu kết tụ gần như ngay khi vừa chạm (0.15s),
+      // toàn bộ timeline dồn sớm lên ~1.85s, tổng thời lượng còn ~8.3s.
+      logoTl.set(glowCore, { opacity: 0, scale: 0.3 }, 0);
+      logoTl.to(glowCore, { opacity: 0.45, scale: 0.55, duration: 1.5, ease: 'sine.out' }, 0.1);
+      logoTl.to(dustProxy, {
+        t: 1, duration: 2.9, ease: 'power2.out',
+        onUpdate: function () { assemblyProgress = dustProxy.t; drawLogoAssembly(); }
+      }, 0.15);
+      logoTl.to(glowShape, { opacity: 0.55, duration: 2.0, ease: 'sine.out' }, 0.75);
+      logoTl.to(finalImg, { opacity: 1, duration: 0.8, ease: 'power1.out' }, 2.7);
+      logoTl.to(assemblyCanvas, { opacity: 0, duration: 0.8, ease: 'power1.out' }, 2.7);
+      logoTl.to(glowCore, { opacity: 0.85, scale: 0.9, duration: 1.4, ease: 'sine.inOut' }, 2.75);
+      logoTl.to(glowShape, { opacity: 0.85, duration: 1.2, ease: 'sine.inOut' }, 2.85);
+      logoTl.set(sweepOverlay, { opacity: 1, backgroundPositionX: '-130%' }, 3.65);
+      logoTl.to(sweepOverlay, { backgroundPositionX: '230%', duration: 4.2, ease: 'sine.inOut' }, 3.65);
+      logoTl.to(sweepOverlay, { opacity: 0, duration: 0.45 }, 7.45);
+      logoTl.to(flashLayer, { opacity: 0.55, duration: 0.16, ease: 'power1.out' }, 5.7);
+      logoTl.to(flashLayer, { opacity: 0, duration: 0.7, ease: 'power1.out' }, 5.86);
+      logoTl.to(glowCore, { opacity: 0.6, scale: 1, duration: 0.45, ease: 'sine.inOut' }, 7.45);
+      // Quét sáng xong (~7.9s) là kết thúc timeline luôn — không giữ thêm hold dài,
+      // chuyển cảnh liền sang phần intro/thiệp tiếp theo.
+    }
+
+    function startLogoIntro() {
+      if (logoStarted) return;
+      logoStarted = true;
+      document.body.style.overflow = 'hidden';
+      startLogoAudio();
+      initLogoBgParticles();
+
+      const img = document.getElementById('logo-final');
+      const begin = function () {
+        if (logoTlStarted) return;
+        if (img && img.naturalWidth) {
+          logoDust = buildLogoDust(img);
+          prepLogoDust();
+        }
+        resizeLogoAssembly();
+        buildLogoTimeline();
+      };
+
+      requestAnimationFrame(function () {
+        resizeLogoAssembly();
+        if (img && img.complete && img.naturalWidth) {
+          begin();
+          return;
+        }
+        if (img) {
+          img.addEventListener('load', begin, { once: true });
+          img.addEventListener('error', function () {
+            setLogoFinalState();
+            setTimeout(transitionFromLogoToPhotos, 1800);
+          }, { once: true });
+        }
+        setTimeout(function () { if (!logoTlStarted) begin(); }, 2000);
+      });
+
+      window.addEventListener('resize', function () {
+        resizeLogoAssembly();
+        if (assemblyProgress > 0) drawLogoAssembly();
+      });
+    }
+
+
+    // DANH SÁCH KHÁCH MỜI - Thêm/sửa tên khách ở đây.
+    // Link mời từng khách sẽ có dạng: ...ten-file.html?id=01 (theo mã bên dưới)
+    const GUEST_LIST = {
+      "01": "Duy Phong",
+      "02": "Hà Thanh Trọng",
+      "03": "Tiến Đô",
+      "04": "Hoàng Văn",
+      "05": "Quốc Huy",
+      "06": "A Production",
+      "07": "Cô Ngọc Vân",
+      "08": "Thu Nga",
+      "09": "Hưng Phú",
+      "10": "Bảo Châu",
+      "11": "Kiều Diễm",
+      "12": "Kiều Trinh",
+      "13": "Em Bảo Phúc",
+      "14": "Phú Cường",
+      "15": "Đông Phương",
+      "16": "Thành Đạt",
+      "17": "Minh Khôi",
+      "18": "Linh San",
+      "19": "Anh Việt Hiếu",
+      "20": "Lan Phương",
+      "21": "Minh Ngân",
+      "22": "Tuyết Như",
+      "23": "Cô Tâm Như",
+      "24": "Khôi & Thư",
+      "25": "Chị Kim Ngân",
+      "26": "Nhật Đăng",
+      "27": "Tuấn Kiệt",
+      "28": "Quang Vinh",
+      "29": "Huỳnh Ty",
+      "30": "Cô Thương Thương",
+      "31": "Thanh Tùng",
+      "32": "Cô Bích Phương",
+      "33": "Tuấn Kiệt",
+      "34": "Em Minh Anh"
+    };
+
+    // URL Guest Parameter Handling (?id=01)
+    function initGuestNameFromURL() {
+      const urlParams = new URLSearchParams(window.location.search);
+      let guestId = (urlParams.get('id') || '').trim();
+      if (/^\d$/.test(guestId)) guestId = '0' + guestId; // ?id=1 -> 01
+      if (guestId && GUEST_LIST[guestId]) {
+        document.querySelectorAll('.guest-name-text').forEach(el => el.innerText = GUEST_LIST[guestId]);
+      }
+    }
+    const TARGET = new Date('January 22, 2027 17:00:00').getTime();
+    const $ = id => document.getElementById(id);
+
+    function startLogoAudio() { const a = $('intro-bg-audio'); a.currentTime = 0; a.volume = 1; a.play().catch(() => { }) }
+    function transitionFromLogoToPhotos() {
+      if (logoTransitioned) return; logoTransitioned = true;
+      if (logoTl && window.gsap) logoTl.kill(); stopLogoParticles();
+      $('li-flash').classList.add('ci-flash-active', 'act');
+      $('pi').classList.remove('hidden');
+      const L = $('logo-intro'); setTimeout(() => L.classList.add('ci-exit'), 60); setTimeout(() => L.remove(), 1300);
+      startPhotos();
+    }
+    function buildAtmos() {
+      const pt = $('ci-particles');
+      for (let i = 0; i < 26; i++) { const e = document.createElement('span'); e.style.left = Math.random() * 100 + '%'; e.style.top = Math.random() * 100 + '%'; e.style.animationDelay = Math.random() * 5 + 's'; e.style.animationDuration = 4 + Math.random() * 3 + 's'; pt.appendChild(e) }
+    }
+    /* ===== tia lửa / pháo hoa ===== */
+    const FW = { c: null, x: null, p: [], on: false, last: 0, k: 1 };
+    const PAL = { g: ['#fff4da', '#f3d675', '#d4af37', '#ffe7a8'], w: ['#ffffff', '#fff4da', '#ffe7a8', '#f3d675'], p: ['#ffe7a8', '#fff4da', '#f3d675', '#ffffff'] };
+    function fwInit() {
+      const c = $('fw'), d = Math.min(devicePixelRatio || 1, 2); FW.c = c; FW.x = c.getContext('2d');
+      c.width = innerWidth * d; c.height = innerHeight * d; FW.x.setTransform(d, 0, 0, d, 0, 0);
+      FW.k = Math.max(.8, Math.min(1.5, Math.min(innerWidth, innerHeight) / 520));
+    }
+    function fwBurst(x, y, pal, n) {
+      for (let i = 0; i < n; i++) {
+        const a = Math.PI * 2 * i / n + Math.random() * .12, v = (1.3 + Math.random() * 3.7) * FW.k;
+        FW.p.push({ x, y, px: x, py: y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, age: 0, life: 1.1 + Math.random() * .9, c: pal[(Math.random() * pal.length) | 0], w: 1 + Math.random() * 1.5 });
+      }
+      for (let i = 0; i < 14; i++) {
+        const a = Math.random() * 6.283, v = Math.random() * 1.4 * FW.k;
+        FW.p.push({ x, y, px: x, py: y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, age: 0, life: 1.6 + Math.random() * .8, c: '#fff4da', w: 1.8 });
+      }
+    }
+    function fwLoop(t) {
+      if (!FW.on) return;
+      const dt = Math.min((t - FW.last) / 16.67 || 1, 3); FW.last = t; const x = FW.x;
+      x.globalCompositeOperation = 'destination-out'; x.fillStyle = 'rgba(0,0,0,.22)'; x.fillRect(0, 0, innerWidth, innerHeight);
+      x.globalCompositeOperation = 'lighter'; x.lineCap = 'round';
+      const keep = [];
+      for (const p of FW.p) {
+        p.age += dt / 60; if (p.age >= p.life) continue;
+        const dr = Math.pow(.972, dt); p.vx *= dr; p.vy = p.vy * dr + .045 * dt * FW.k;
+        p.px = p.x; p.py = p.y; p.x += p.vx * dt; p.y += p.vy * dt;
+        x.globalAlpha = Math.max(0, 1 - p.age / p.life); x.strokeStyle = p.c; x.lineWidth = p.w;
+        x.beginPath(); x.moveTo(p.px, p.py); x.lineTo(p.x, p.y); x.stroke(); keep.push(p);
+      }
+      FW.p = keep; x.globalAlpha = 1; requestAnimationFrame(fwLoop);
+    }
+    /* ===== INTRO: 2 ảnh dọc hiện trước giữa màn hình -> trượt về cột trái, 3 ảnh ngang lần lượt trượt vào ===== */
+    function startPhotos() {
+      buildAtmos();
+      const T = (fn, t) => setTimeout(fn, t), v = [$('v1'), $('v2')], rot = [-3, 3];
+      const tw0 = Math.min((innerWidth * .9 - 18) / 2, innerHeight * .56 * 9 / 16), cx = innerWidth / 2, cy = innerHeight / 2 + 4;
+      const geo = v.map((el, i) => {
+        const r = el.getBoundingClientRect(), tx = cx + (i ? 1 : -1) * (tw0 / 2 + 9), s = tw0 / r.width;
+        const dx = tx - (r.left + r.width / 2), dy = cy - (r.top + r.height / 2);
+        el.style.opacity = '0'; el.style.transform = 'translate(' + dx + 'px,' + (dy + 46) + 'px) scale(' + s + ') rotate(' + rot[i] + 'deg)';
+        return { dx, dy, s };
+      });
+      void $('board').offsetWidth;
+      v.forEach((el, i) => T(() => {
+        el.style.transition = 'opacity .9s ease,transform 1.3s cubic-bezier(.2,.8,.2,1)';
+        el.style.opacity = '1'; el.style.transform = 'translate(' + geo[i].dx + 'px,' + geo[i].dy + 'px) scale(' + geo[i].s + ') rotate(0deg)';
+      }, 700 + i * 380));
+      T(() => v.forEach(el => { el.style.transition = 'transform 1.5s cubic-bezier(.65,0,.25,1)'; el.style.transform = 'none' }), 3500);
+      ['l1', 'l2', 'l3'].forEach((id, i) => T(() => $(id).classList.add('in'), 3900 + i * 450));
+      T(() => { $('sheen').classList.add('go') }, 5900);
+      T(() => document.querySelectorAll('#board .ph').forEach((e, i) => { e.style.animationDelay = (-i * .9) + 's'; e.classList.add('fl') }), 5300);
+      T(photosToGoat, 7900);
+    }
+    /* ===== con dê Đinh Mùi: chạy vào -> gom 5 ảnh -> hô biến thành bao lì xì -> đặt giữa -> chạy thẳng qua phải ===== */
+    function photosToGoat() {
+      const pi = $('pi'), g = $('goat'), cover = $('cover'), li = $('li'), liw = document.querySelector('.liw'), head = g.querySelector('.ghead'), carry = $('carry');
+      fwInit(); FW.on = true; FW.last = performance.now(); requestAnimationFrame(fwLoop);
+      li.classList.add('pre', 'locked'); cover.classList.remove('hidden'); cover.classList.add('zoom');
+      liw.style.opacity = '0'; g.classList.add('run');
+      const gw = g.offsetWidth, gh = g.offsetHeight, vw = innerWidth, k = gw / 320;
+      const lr = li.getBoundingClientRect(), Lw = lr.width, Lh = lr.height, tx = lr.left + Lw / 2, ty = lr.top;
+      /* bản sao lì xì (hiện ra khi "hô biến") */
+      const cl = li.cloneNode(true); cl.removeAttribute('id'); cl.removeAttribute('onclick');
+      cl.style.cssText = 'width:' + Lw + 'px;margin:0;animation:none';
+      carry.style.width = Lw + 'px'; carry.style.height = Lh + 'px'; carry.appendChild(cl);
+      const mp = b => { const a = b * 13 * Math.PI / 180, c = Math.cos(a), s = Math.sin(a); return { x: (252 + 48 * c - 6 * s) * k, y: (62 + 48 * s + 6 * c) * k } };
+      const m0 = mp(0), m1 = mp(1), Ls = tx - m0.x, Ts = ty - m1.y - 2, hoofY = Ts + gh * .93, mx = Ls + m0.x, my = Ts + m0.y;
+      const s0 = Math.min(.34, .62 * gh / Lh);
+      const E = {
+        o: t => 1 - Math.pow(1 - t, 2.2), io: t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2, i: t => Math.pow(t, 1.8), c: t => 1 - Math.pow(1 - t, 3),
+        bk: t => 1 + 2.7 * Math.pow(t - 1, 3) + 1.7 * Math.pow(t - 1, 2)
+      };
+      /* mốc thời gian (ms) */
+      const T1 = 1830, GAP = 180, DUR = 800, TF0 = T1 + 250, TP = TF0 + 4 * GAP + DUR + 100, TB = TP + 450, T2 = TB + 500, T3 = T2 + 950, T5 = T3 + 250, T6 = T5 + 1150;
+      const fl = ['v1', 'v2', 'l1', 'l2', 'l3'].map((id, i) => ({ el: $(id), st: TF0 + i * GAP, on: 0 }));
+      let L = -gw * 1.1, b = 0, stood = false, gathered = false, poofed = false, landed = false, ran = false, f2 = 0, f3 = 0;
+      const t0 = performance.now();
+      const rate = r => g.getAnimations({ subtree: true }).forEach(a => { try { a.updatePlaybackRate(r) } catch (e) { } });
+      const spark = () => {
+        for (let i = 0; i < 2; i++) {
+          const x0 = L + gw * (.08 + Math.random() * .3), y0 = hoofY - Math.random() * 8;
+          FW.p.push({ x: x0, y: y0, px: x0, py: y0, vx: -(.6 + Math.random() * 1.7) * FW.k, vy: -Math.random() * 1.3 * FW.k, age: 0, life: .5 + Math.random() * .5, c: PAL.g[(Math.random() * 4) | 0], w: 1 + Math.random() * 1.4 })
+        }
+      };
+      /* ảnh bay cong mềm về miệng dê: nhấc lên -> lướt theo cung -> thu nhỏ vào điểm sáng */
+      const orb = document.createElement('div'); orb.className = 'gorb'; orb.style.left = mx + 'px'; orb.style.top = my + 'px'; document.body.appendChild(orb);
+      let arrived = 0; const flying = [];
+      const fly = (f, i) => {
+        const el0 = f.el, r = el0.getBoundingClientRect(), dx = mx - (r.left + r.width / 2), dy = my - (r.top + r.height / 2), sg = i % 2 ? 1 : -1;
+        const el = el0.cloneNode(true); el.removeAttribute('id'); el.className = 'ph';
+        el.style.cssText = 'position:fixed;left:' + r.left + 'px;top:' + r.top + 'px;width:' + r.width + 'px;height:' + r.height + 'px;margin:0;z-index:144;opacity:1;transform:none;animation:none;transition:none;pointer-events:none;will-change:transform,opacity';
+        document.body.appendChild(el); el0.style.visibility = 'hidden'; setTimeout(() => el.remove(), DUR + 120);
+        const cxp = dx * .18 + sg * Math.min(vw * .16, r.width * .9), cyp = Math.min(dy * .2, 0) - Math.min(innerHeight * .14, r.height * .8);
+        const kf = [], N = 16, ez = q => q < .5 ? 2 * q * q : 1 - Math.pow(-2 * q + 2, 2) / 2;
+        kf.push({ transform: 'translate(0,0) scale(1) rotate(0deg)', opacity: 1, filter: 'brightness(1)', offset: 0 });
+        kf.push({ transform: 'translate(0,-' + (r.height * .06) + 'px) scale(1.05) rotate(0deg)', opacity: 1, filter: 'brightness(1.3) drop-shadow(0 0 18px rgba(243,214,117,.95))', offset: .16 });
+        for (let k = 1; k <= N; k++) {
+          const q = k / N, e = ez(q), u = 1 - e, x = 2 * u * e * cxp + e * e * dx, y = 2 * u * e * cyp + e * e * dy;
+          kf.push({
+            transform: 'translate(' + x + 'px,' + y + 'px) scale(' + Math.max(.03, 1 - .97 * Math.pow(e, .85)) + ') rotate(' + (sg * 9 * Math.sin(Math.PI * e)) + 'deg)',
+            opacity: q > .9 ? 1 - (q - .9) * 10 : 1, filter: 'brightness(1.25) drop-shadow(0 0 16px rgba(243,214,117,.9))', offset: .16 + .84 * q
+          });
+        }
+        el.animate(kf, { duration: DUR, easing: 'linear', fill: 'forwards' });
+        flying.push({ el, st: t0 + f.st, dur: DUR });
+      };
+      const trail = now => {
+        flying.forEach(o => {
+          const q = (now - o.st) / o.dur; if (q < .12 || q > .97) return; const r = o.el.getBoundingClientRect();
+          const x = r.left + r.width / 2, y = r.top + r.height / 2;
+          FW.p.push({ x, y, px: x, py: y, vx: (Math.random() - .5) * .8 * FW.k, vy: (Math.random() * .6) * FW.k, age: 0, life: .45 + Math.random() * .4, c: PAL.g[(Math.random() * 4) | 0], w: 1 + Math.random() * 1.3 })
+        })
+      };
+      const arrive = () => {
+        arrived++;
+        const rg = document.createElement('div'); rg.className = 'arr'; rg.style.left = mx + 'px'; rg.style.top = my + 'px'; document.body.appendChild(rg); setTimeout(() => rg.remove(), 700);
+        orb.style.opacity = Math.min(1, .35 + arrived * .17); orb.style.transform = 'scale(' + (.35 + arrived * .2) + ')';
+        fwBurst(mx, my, PAL.g, 14)
+      };
+      (function step(now) {
+        const t = now - t0;
+        let cx = tx, cy = ty, sc = 1, rot = 0, show = true;
+        if (t < T1) {
+          const p = t / T1; L = Ls + (-gw * 1.1 - Ls) * (1 - E.o(p));
+          rate(.25 + .75 * Math.pow(1 - p, 1.2)); if (p < .96) spark();
+          show = false;
+        } else {
+          if (!stood) { stood = true; L = Ls; g.classList.add('stand') }
+          if (!gathered) { gathered = true; pi.classList.add('gather') }
+          fl.forEach((f, i) => { if (!f.on && t >= f.st) { f.on = 1; fly(f, i) } if (f.on && !f.arr && t >= f.st + DUR * .96) { f.arr = 1; arrive() } }); trail(now);
+          if (t < TP) {
+            let n = 0; fl.forEach(f => { const d = t - (f.st + DUR); if (d >= 0 && d < 220) n += (1 - d / 220) * .32 });
+            b = Math.min(.5, n); show = false;
+          } else {
+            if (!poofed) {
+              poofed = true;
+              orb.style.transition = 'opacity .35s ease'; orb.style.opacity = '0'; setTimeout(() => orb.remove(), 500); const po = document.createElement('div'); po.className = 'poof'; po.style.left = mx + 'px'; po.style.top = my + 'px'; document.body.appendChild(po); setTimeout(() => po.remove(), 900);
+              fwBurst(mx, my, PAL.g, 80); fwBurst(mx, my, PAL.w, 40);
+              if (window.confetti) confetti({ particleCount: 36, spread: 70, startVelocity: 16, gravity: .7, ticks: 110, origin: { x: mx / innerWidth, y: my / innerHeight }, colors: ['#f3d675', '#d4af37', '#e5303c', '#fff4da'], scalar: .7 });
+              carry.style.display = 'block'; pi.remove();
+            }
+            if (t < TB) { const q = Math.min(1, (t - TP) / 380); b = 0; const m = mp(0); cx = L + m.x; cy = Ts + m.y; sc = Math.max(.001, s0 * E.bk(q)); rot = Math.sin(now / 110) * 5 }
+            else if (t < T2) { const q = E.io((t - TB) / (T2 - TB)); b = q; const m = mp(b); cx = L + m.x; cy = Ts + m.y; sc = s0; rot = Math.sin(now / 110) * 2.5 * (1 - q) }
+            else if (t < T3) {
+              b = 1; const q = (t - T2) / (T3 - T2), e = E.io(q), x0 = Ls + m1.x, y0 = Ts + m1.y;
+              cx = x0 + (tx - x0) * e; cy = y0 + (ty - y0) * e - Math.sin(Math.PI * q) * Lh * .10; sc = s0 + (1 - s0) * E.c(q); rot = 0
+            }
+            else {
+              if (!landed) {
+                landed = true;
+                cl.classList.remove('pre'); const seal = cl.querySelector('.seal'); seal.classList.add('impact'); cover.classList.add('go'); setTimeout(() => cover.classList.add('go2'), 380);
+                const r = seal.getBoundingClientRect();
+                if (window.confetti) confetti({ particleCount: 80, spread: 85, startVelocity: 22, gravity: .8, ticks: 150, origin: { x: (r.left + r.width / 2) / innerWidth, y: (r.top + r.height / 2) / innerHeight }, colors: ['#f3d675', '#d4af37', '#e5303c', '#fff4da', '#fff4da'], scalar: .85 });
+                const W = innerWidth, H = innerHeight, keys = ['g', 'w', 'p'];
+                [0, 420, 900].forEach((d, i) => setTimeout(() => fwBurst(W * (.2 + Math.random() * .6), H * (.12 + Math.random() * .26), PAL[keys[i]], 85), d));
+                const a = $('intro-bg-audio'), v0 = a.volume, ta = performance.now();
+                const ta2 = performance.now() + 2800; setTimeout(() => { (function fd(n) { const kk = Math.min(1, Math.max(0, (n - ta2) / 2500)); a.volume = v0 * (1 - .7 * kk); if (kk < 1) requestAnimationFrame(fd) })(performance.now()) }, 2800);
+                setTimeout(() => { seal.classList.remove('impact'); seal.style.animation = 'none'; cover.classList.remove('zoom') }, 1000);
+              }
+              b = t < T3 + 400 ? 1 - E.io((t - T3) / 400) : 0;
+              if (t >= T5) {
+                if (!ran) { ran = true; g.classList.remove('stand'); rate(1.25) }
+                const q = Math.min(1, (t - T5) / (T6 - T5)); L = Ls + (vw + gw * .15 - Ls) * E.i(q); if (q < .95) spark();
+              }
+            }
+          }
+        }
+        g.style.transform = 'translate3d(' + L + 'px,' + Ts + 'px,0)'; head.style.transform = 'rotate(' + (b * 13) + 'deg)';
+        if (show) carry.style.transform = 'translate3d(' + (cx - Lw / 2) + 'px,' + cy + 'px,0) rotate(' + rot + 'deg) scale(' + sc + ')';
+        if (t < T6) requestAnimationFrame(step); else done();
+      })(t0);
+      function done() {
+        g.remove();
+        const rs = li.querySelector('.seal'); rs.style.transition = 'none'; rs.style.animation = 'none';
+        li.classList.remove('pre'); liw.style.opacity = ''; liw.classList.add('placed');
+        carry.remove();
+        setTimeout(() => { li.classList.remove('locked'); $('cover').classList.add('ready'); liReady = true; const rs2 = li.querySelector('.seal'); rs2.style.transition = ''; rs2.style.animation = '' }, 900);
+        setTimeout(() => { FW.on = false; const f = $('fw'); if (f) f.remove() }, 2500);
+      }
+    }
+    $('tap').addEventListener('click', () => {
+      $('tap').classList.add('out'); $('logo-intro').classList.remove('hidden');
+      startLogoIntro(); setTimeout(() => $('tap').remove(), 650);
+    }, { once: true });
+    let liReady = false;
+    function openLi() {
+      const li = $('li'); if (!liReady || li.classList.contains('locked') || li.classList.contains('pre') || li.classList.contains('open')) return; li.classList.add('open'); $('cover').classList.add('op');
+      if (window.confetti) confetti({ particleCount: 110, spread: 90, origin: { y: .55 }, colors: ['#d4af37', '#f3d675', '#d11a2c', '#fff4da'] });
+      setTimeout(() => {
+        const i = $('intro-bg-audio'); i.pause(); i.currentTime = 0;
+        { const m = $('custom-bg-audio'), p = $('phao-audio'); m.volume = .75; m.currentTime = 0; m.play().catch(() => { }); p.currentTime = 0; p.volume = 1; p.play().catch(() => { }) }
+        $('cover').classList.add('out');
+        setTimeout(() => { $('cover').classList.add('hidden'); $('scroll').scrollTop = 0; $('card').classList.add('on'); startCard() }, 650);
+      }, 1500);
+    }
+    function closeCard() {
+      const a = $('custom-bg-audio'); a.pause(); a.currentTime = 0; { const p = $('phao-audio'); p.pause(); p.currentTime = 0 } stopAuto();
+      $('card').classList.remove('on'); document.querySelectorAll('.rl').forEach(p => p.classList.remove('in'));
+      const c = $('cover'); c.classList.remove('hidden'); void c.offsetWidth; c.classList.remove('out', 'op'); $('li').classList.remove('open');
+    }
+    /* hiện dần từng khối khi cuộn tới */
+    let io; function watchReveal() {
+      if (io) io.disconnect();
+      io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('in') }), { root: $('scroll'), threshold: .18 });
+      document.querySelectorAll('.rl').forEach(p => io.observe(p));
+    }
+    /* tự cuộn như thiệp cũ: chạm / giữ / lăn chuột thì dừng, thả ra thì chạy tiếp */
+    let asRaf = 0, asPos = 0, asLast = 0, asOn = false, asHold = false, asTimer = 0;
+    const AS_SPEED = 0.034; /* px/ms ≈ 34px mỗi giây */
+    function setBadge(v) { }
+    function startAuto() {
+      stopAuto(); const sc = $('scroll'); asPos = sc.scrollTop; asLast = 0; asOn = true; setBadge(true);
+      const step = t => {
+        if (!asOn) return;
+        if (!asLast) asLast = t; const dt = Math.min(t - asLast, 60); asLast = t;
+        if (!asHold) {
+          asPos += dt * AS_SPEED; sc.scrollTop = asPos;
+          if (sc.scrollTop + sc.clientHeight >= sc.scrollHeight - 4) { asOn = false; setBadge(false); return }
+        }
+        asRaf = requestAnimationFrame(step);
+      };
+      asRaf = requestAnimationFrame(step);
+    }
+    function stopAuto() { asOn = false; cancelAnimationFrame(asRaf); clearTimeout(asTimer); setBadge(false) }
+    function holdAuto() { asHold = true; clearTimeout(asTimer); setBadge(false) }
+    function releaseAuto(d) { clearTimeout(asTimer); asTimer = setTimeout(() => { asHold = false; const sc = $('scroll'); asPos = sc.scrollTop; asLast = 0; if (!asOn) startAuto(); else setBadge(true) }, d) }
+    function startCard() {
+      watchReveal();
+      const sc = $('scroll');
+      if (!sc._bound) {
+        sc._bound = 1;
+        sc.addEventListener('touchstart', holdAuto, { passive: true }); sc.addEventListener('touchend', () => releaseAuto(700), { passive: true });
+        sc.addEventListener('mousedown', holdAuto); sc.addEventListener('mouseup', () => releaseAuto(300));
+        sc.addEventListener('wheel', () => { holdAuto(); releaseAuto(900) }, { passive: true });
+      }
+      asHold = false; setTimeout(startAuto, 1200);
+    }
+    function updateCountdown() {
+      const df = Math.max(0, TARGET - Date.now()), p = n => String(n).padStart(2, '0');
+      $('cd-days').innerText = p(Math.floor(df / 864e5)); $('cd-hours').innerText = p(Math.floor(df % 864e5 / 36e5)); $('cd-mins').innerText = p(Math.floor(df % 36e5 / 6e4)); $('cd-secs').innerText = p(Math.floor(df % 6e4 / 1e3))
+    }
+    updateCountdown(); setInterval(updateCountdown, 1000);
+    initGuestNameFromURL();
+
+    /* ===== PORT TỪ THIỆP CŨ: reset khi rời tab, chặn menu/kéo ảnh/lưu trang ===== */
+    let pageNavigating = false;
+    const markNavigating = () => { pageNavigating = true; setTimeout(() => { pageNavigating = false }, 3000) };
+    window.addEventListener('beforeunload', markNavigating);
+    window.addEventListener('pagehide', markNavigating);
+    document.addEventListener('visibilitychange', function () {
+      if (!document.hidden || pageNavigating) return;
+      document.querySelectorAll('audio, video').forEach(function (m) { try { m.pause() } catch (err) { } });
+      setTimeout(function () { if (document.hidden && !pageNavigating) location.reload() }, 60);
+    });
+    window.addEventListener('pageshow', e => { if (e.persisted) location.reload() });
+    document.addEventListener('contextmenu', e => e.preventDefault());
+    document.addEventListener('dragstart', e => { if (e.target && e.target.tagName === 'IMG') e.preventDefault() });
+    document.addEventListener('keydown', e => {
+      const key = e.key ? e.key.toLowerCase() : '';
+      if ((e.ctrlKey || e.metaKey) && (key === 's' || key === 'c' || key === 'u')) e.preventDefault();
+    });
+  </script>
+</body>
+
+</html>
