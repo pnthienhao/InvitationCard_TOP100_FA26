@@ -3040,7 +3040,7 @@
 
       .li {
         margin: 0;
-        width: min(30vw, 200px, 48dvh)
+        width: min(30vw, 200px, 42dvh)
       }
 
       .hint {
@@ -4522,6 +4522,8 @@
       fwInit(); FW.on = true; FW.last = performance.now(); requestAnimationFrame(fwLoop);
       li.classList.add('pre', 'locked'); cover.classList.remove('hidden'); cover.classList.add('zoom');
       liw.style.opacity = '0'; g.classList.add('run');
+      /* màn ngang/thấp: lì xì sát mép trên -> thu nhỏ dê vừa đủ để đầu không bị cắt khỏi màn hình */
+      { const kmax = Math.max(.3, (li.getBoundingClientRect().top - 18) / 68.6); if (g.offsetWidth / 320 > kmax) g.style.width = (320 * kmax) + 'px'; }
       const gw = g.offsetWidth, gh = g.offsetHeight, vw = innerWidth, k = gw / 320;
       const lr = li.getBoundingClientRect(), Lw = lr.width, Lh = lr.height, tx = lr.left + Lw / 2, ty = lr.top;
       /* bản sao lì xì (hiện ra khi "hô biến") */
