@@ -1657,12 +1657,12 @@
 
     .li .sheet b {
       display: block;
-      font-size: clamp(.9rem, 4vw, 1.15rem)
+      font-size: clamp(.6rem, 2.8vw, .78rem)
     }
 
     .li .sheet em {
       display: block;
-      font: normal clamp(1.2rem, 6vw, 1.6rem)/1.1 'Great Vibes', cursive;
+      font: normal clamp(.95rem, 4.2vw, 1.2rem)/1.15 'Great Vibes', cursive;
       margin-top: 4px;
       word-break: break-word
     }
@@ -3663,7 +3663,8 @@
 .cdui:after{box-shadow:0 -3px 6px rgba(0,0,0,.5)}
 /* chữ: mỗi hàng một từ, cỡ chữ tự co theo bề ngang liễn và chiều cao khung */
 .cdui span{
-  position:absolute;left:0;right:0;top:20px;height:calc(var(--H) - 40px);
+  /* neo theo mép dưới: khi cuộn thả xuống, chữ trôi xuống cùng cuộn (không đứng yên) */
+  position:absolute;left:0;right:0;top:auto;bottom:20px;height:calc(var(--H) - 40px);
   display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;
   writing-mode:horizontal-tb;text-orientation:mixed;white-space:nowrap;letter-spacing:0;
   font:700 min(calc((var(--cw) - 14px)/3.75),calc((var(--H) - 90px)/9))/1.2 'Montserrat',sans-serif}
