@@ -2460,7 +2460,7 @@
       position: fixed;
       left: 0;
       top: 50%;
-      width: clamp(250px, 72vw, 560px);
+      width: clamp(300px, 86vw, 670px);
       z-index: 140;
       pointer-events: none;
       display: none;
@@ -3262,7 +3262,7 @@
     /* ===== DÊ ĐINH MÙI cầm lì xì ===== */
     #goat {
       top: 0;
-      width: clamp(190px, min(60vw, 86vh), 430px);
+      width: clamp(230px, min(72vw, 100vh), 520px);
       transform: translate3d(-130vw, 0, 0)
     }
 
@@ -3565,7 +3565,41 @@
     #cover:not(.ready) .li .shine {
       animation: none !important
     }
-  </style>
+  
+/* ===== FIX LƯỚI 3 ẢNH: không cho ảnh tự phình làm vỡ bên phải trên điện thoại ===== */
+#scroll{overflow-x:hidden}
+.cb{width:100%;min-width:0;box-sizing:border-box}
+.rl{min-width:0;max-width:100%}
+.gg2{grid-template-columns:repeat(2,minmax(0,1fr));width:100%;max-width:410px;box-sizing:border-box}
+.gp2{min-width:0;overflow:hidden;box-sizing:border-box}
+.gp2 img{position:absolute;left:6px;top:6px;width:calc(100% - 12px);height:calc(100% - 12px);max-width:none;display:block}
+.gp2 .gc{z-index:2}
+
+/* bỏ gạch ngang hai bên tiêu đề mục */
+.nsec:before,.nsec:after{display:none!important;content:none!important}
+
+.arr.big{width:70px;height:70px;margin:-35px 0 0 -35px;animation:arrr .8s ease-out forwards}
+
+/* ===== CÂU ĐỐI KIỂU MỚI: liễn sơn son, khung vàng đôi, trục gỗ có núm, hoa văn quả trám ===== */
+.cdui{width:clamp(50px,12.8vw,80px);border:0;border-radius:2px;
+  background:
+    repeating-linear-gradient(45deg,rgba(243,214,117,.07) 0 1px,transparent 1px 14px),
+    repeating-linear-gradient(-45deg,rgba(243,214,117,.07) 0 1px,transparent 1px 14px),
+    linear-gradient(180deg,#a3121f 0%,#8a0e19 50%,#a3121f 100%);
+  box-shadow:inset 0 0 0 2px #d4af37,inset 0 0 0 5px #7a0b16,inset 0 0 0 6px rgba(243,214,117,.7),0 18px 34px rgba(0,0,0,.55)}
+.cdui:before,.cdui:after{left:0;right:0;height:14px;border-radius:7px;z-index:3;
+  background:
+    radial-gradient(circle at 7px 50%,#fff4da 0 2px,#d4af37 3px,#7a5409 7px,transparent 7.5px) left/14px 100% no-repeat,
+    radial-gradient(circle at 7px 50%,#fff4da 0 2px,#d4af37 3px,#7a5409 7px,transparent 7.5px) right/14px 100% no-repeat,
+    linear-gradient(#fff4da,#d4af37 45%,#8a620f 100%) center/calc(100% - 14px) 100% no-repeat;
+  box-shadow:0 3px 7px rgba(0,0,0,.45)}
+.cdui:before{top:0}
+.cdui:after{top:auto;bottom:0;box-shadow:0 -3px 7px rgba(0,0,0,.45)}
+.cdui span{top:30px;height:calc(var(--H) - 60px);text-shadow:0 1px 0 #6a4408,0 0 10px rgba(243,214,117,.35)}
+.cdui span b{color:#fdecb2}
+.cdui span u{flex:0 0 auto;height:auto;font:400 .5em/1 'Montserrat',sans-serif;color:#f3d675;opacity:.95;text-shadow:none}
+.cdui span u:before{content:"◆"}
+</style>
   <script>
     (function () {
       var opts = { passive: false };
@@ -3802,32 +3836,48 @@
               <stop offset="1" stop-color="#ff6a63" stop-opacity="0" />
             </radialGradient>
             <symbol id="mai" viewBox="-12 -12 24 24">
-              <g fill="rgba(244,176,192,.16)" stroke="#f3d675" stroke-width=".8">
-                <ellipse cy="-5.6" rx="3.7" ry="5.2" />
-                <ellipse cy="-5.6" rx="3.7" ry="5.2" transform="rotate(72)" />
-                <ellipse cy="-5.6" rx="3.7" ry="5.2" transform="rotate(144)" />
-                <ellipse cy="-5.6" rx="3.7" ry="5.2" transform="rotate(216)" />
-                <ellipse cy="-5.6" rx="3.7" ry="5.2" transform="rotate(288)" />
+              <defs>
+                <radialGradient id="maig" cx="50%" cy="40%" r="75%">
+                  <stop offset="0" stop-color="#fff6c4" />
+                  <stop offset=".55" stop-color="#f6cf4a" />
+                  <stop offset="1" stop-color="#c98a12" />
+                </radialGradient>
+              </defs>
+              <g fill="url(#maig)" stroke="#8a620f" stroke-width=".45" stroke-linejoin="round">
+                <circle cx="0" cy="-6" r="4.6" />
+                <circle cx="0" cy="-6" r="4.6" transform="rotate(72)" />
+                <circle cx="0" cy="-6" r="4.6" transform="rotate(144)" />
+                <circle cx="0" cy="-6" r="4.6" transform="rotate(216)" />
+                <circle cx="0" cy="-6" r="4.6" transform="rotate(288)" />
               </g>
-              <circle r="2" fill="#f7c948" />
+              <g stroke="#fff6c4" stroke-width=".4" stroke-linecap="round" opacity=".8" fill="none">
+                <path d="M0 -4.2V-8.6" /><path d="M0 -4.2V-8.6" transform="rotate(72)" /><path d="M0 -4.2V-8.6" transform="rotate(144)" /><path d="M0 -4.2V-8.6" transform="rotate(216)" /><path d="M0 -4.2V-8.6" transform="rotate(288)" />
+              </g>
+              <circle r="2.6" fill="#a3121f" stroke="#f3d675" stroke-width=".5" />
+              <g stroke="#fff4da" stroke-width=".45" stroke-linecap="round">
+                <path d="M0 0V-2" /><path d="M0 0V-2" transform="rotate(72)" /><path d="M0 0V-2" transform="rotate(144)" /><path d="M0 0V-2" transform="rotate(216)" /><path d="M0 0V-2" transform="rotate(288)" />
+              </g>
+              <g fill="#fff4da">
+                <circle cy="-2.1" r=".42" /><circle cy="-2.1" r=".42" transform="rotate(72)" /><circle cy="-2.1" r=".42" transform="rotate(144)" /><circle cy="-2.1" r=".42" transform="rotate(216)" /><circle cy="-2.1" r=".42" transform="rotate(288)" />
+              </g>
             </symbol>
+            <pattern id="lat" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(0)">
+              <path d="M11 1.5L20.5 11 11 20.500 1.5 11Z" fill="none" stroke="#f3d675" stroke-width=".55" />
+              <path d="M11 6.500L15.500 11 11 15.500 6.500 11Z" fill="#f3d675" opacity=".55" />
+              <circle cx="0" cy="0" r="1.2" fill="#f3d675" /><circle cx="22" cy="0" r="1.2" fill="#f3d675" /><circle cx="0" cy="22" r="1.2" fill="#f3d675" /><circle cx="22" cy="22" r="1.2" fill="#f3d675" />
+            </pattern>
           </defs>
         </svg>
         <div class="bk"><svg viewBox="0 0 240 390" aria-hidden="true">
             <rect width="240" height="390" rx="14" fill="url(#bg)" />
             <path d="M0 14Q0 0 14 0H226Q240 0 240 14V172H0Z" fill="#000" opacity=".28" />
           </svg></div>
-        <div class="sheet"><b class="hv">Kính mời</b><em class="guest-name-text">Quý Khách Mời</em><i>FALL 2026</i>
+        <div class="sheet"><b class="hv">Kính mời</b><em class="guest-name-text">Quý Khách Mời</em>
         </div>
         <div class="pk"><svg viewBox="0 0 240 390" aria-hidden="true">
             <path d="M0 20L120 172 240 20V376Q240 390 226 390H14Q0 390 0 376Z" fill="url(#pg)" />
             <path d="M0 20L120 172 240 20V376Q240 390 226 390H14Q0 390 0 376Z" fill="url(#hl)" />
-            <g fill="none" stroke="#f3d675" stroke-width=".8" opacity=".2">
-              <circle cx="120" cy="396" r="56" />
-              <circle cx="120" cy="396" r="80" />
-              <circle cx="120" cy="396" r="104" />
-              <circle cx="120" cy="396" r="128" />
-            </g>
+            <path d="M0 20L120 172 240 20V376Q240 390 226 390H14Q0 390 0 376Z" fill="url(#lat)" opacity=".2" />
             <path d="M8 22L120 160 232 22V376Q232 382 226 382H14Q8 382 8 376Z" fill="none" stroke="url(#gg)"
               stroke-width="1.8" />
             <path d="M15 31L120 154 225 31V371Q225 375 221 375H19Q15 375 15 371Z" fill="none" stroke="#f3d675"
@@ -3849,6 +3899,7 @@
         <div class="flap"><svg viewBox="0 0 240 172" aria-hidden="true">
             <path d="M0 14Q0 0 14 0H226Q240 0 240 14V20L120 172 0 20Z" fill="url(#fg)" />
             <path d="M0 14Q0 0 14 0H226Q240 0 240 14V20L120 172 0 20Z" fill="url(#hl)" />
+            <path d="M0 14Q0 0 14 0H226Q240 0 240 14V20L120 172 0 20Z" fill="url(#lat)" opacity=".18" />
             <path d="M9 9H231V21L120 158 9 21Z" fill="none" stroke="url(#gg)" stroke-width="1.8" />
             <path d="M16 15H224V24L120 148 16 24Z" fill="none" stroke="#f3d675" stroke-width=".5" opacity=".55" />
             <use href="#mai" x="24" y="22" width="26" height="26" />
@@ -4416,7 +4467,7 @@
         bk: t => 1 + 2.7 * Math.pow(t - 1, 3) + 1.7 * Math.pow(t - 1, 2)
       };
       /* mốc thời gian (ms) */
-      const T1 = 1830, GAP = 180, DUR = 800, TF0 = T1 + 250, TP = TF0 + 4 * GAP + DUR + 100, TB = TP + 450, T2 = TB + 500, T3 = T2 + 950, T5 = T3 + 250, T6 = T5 + 1150;
+      const T1 = 1720, GAP = 170, DUR = 960, TF0 = T1 + 300, TP = TF0 + 4 * GAP + DUR + 40, TB = TP + 450, T2 = TB + 500, T3 = T2 + 950, T5 = T3 + 250, T6 = T5 + 1150;
       const fl = ['v1', 'v2', 'l1', 'l2', 'l3'].map((id, i) => ({ el: $(id), st: TF0 + i * GAP, on: 0 }));
       let L = -gw * 1.1, b = 0, stood = false, gathered = false, poofed = false, landed = false, ran = false, f2 = 0, f3 = 0;
       const t0 = performance.now();
@@ -4438,12 +4489,14 @@
         const cxp = dx * .18 + sg * Math.min(vw * .16, r.width * .9), cyp = Math.min(dy * .2, 0) - Math.min(innerHeight * .14, r.height * .8);
         const kf = [], N = 16, ez = q => q < .5 ? 2 * q * q : 1 - Math.pow(-2 * q + 2, 2) / 2;
         kf.push({ transform: 'translate(0,0) scale(1) rotate(0deg)', opacity: 1, filter: 'brightness(1)', offset: 0 });
-        kf.push({ transform: 'translate(0,-' + (r.height * .06) + 'px) scale(1.05) rotate(0deg)', opacity: 1, filter: 'brightness(1.3) drop-shadow(0 0 18px rgba(243,214,117,.95))', offset: .16 });
+        kf.push({ transform: 'translate(0,0) scale(1) rotate(0deg)', opacity: 1, filter: 'brightness(1.1) drop-shadow(0 0 10px rgba(243,214,117,.7))', offset: .05 });
+        kf.push({ transform: 'translate(0,-' + (r.height * .09) + 'px) scale(1.09) rotate(0deg)', opacity: 1, filter: 'brightness(1.55) drop-shadow(0 0 30px rgba(255,236,170,1))', offset: .24 });
+
         for (let k = 1; k <= N; k++) {
           const q = k / N, e = ez(q), u = 1 - e, x = 2 * u * e * cxp + e * e * dx, y = 2 * u * e * cyp + e * e * dy;
           kf.push({
             transform: 'translate(' + x + 'px,' + y + 'px) scale(' + Math.max(.03, 1 - .97 * Math.pow(e, .85)) + ') rotate(' + (sg * 9 * Math.sin(Math.PI * e)) + 'deg)',
-            opacity: q > .9 ? 1 - (q - .9) * 10 : 1, filter: 'brightness(1.25) drop-shadow(0 0 16px rgba(243,214,117,.9))', offset: .16 + .84 * q
+            opacity: q > .9 ? 1 - (q - .9) * 10 : 1, filter: 'brightness(1.25) drop-shadow(0 0 16px rgba(243,214,117,.9))', offset: .24 + .76 * q
           });
         }
         el.animate(kf, { duration: DUR, easing: 'linear', fill: 'forwards' });
@@ -4451,16 +4504,14 @@
       };
       const trail = now => {
         flying.forEach(o => {
-          const q = (now - o.st) / o.dur; if (q < .12 || q > .97) return; const r = o.el.getBoundingClientRect();
+          const q = (now - o.st) / o.dur; if (q < .2 || q > .97) return; const r = o.el.getBoundingClientRect();
           const x = r.left + r.width / 2, y = r.top + r.height / 2;
-          FW.p.push({ x, y, px: x, py: y, vx: (Math.random() - .5) * .8 * FW.k, vy: (Math.random() * .6) * FW.k, age: 0, life: .45 + Math.random() * .4, c: PAL.g[(Math.random() * 4) | 0], w: 1 + Math.random() * 1.3 })
+          for (let j = 0; j < 3; j++) FW.p.push({ x: x + (Math.random() - .5) * r.width * .5, y: y + (Math.random() - .5) * r.height * .5, px: x, py: y, vx: (Math.random() - .5) * 1.2 * FW.k, vy: (Math.random() * .8) * FW.k, age: 0, life: .5 + Math.random() * .5, c: PAL.g[(Math.random() * 4) | 0], w: 1.2 + Math.random() * 1.6 })
         })
       };
       const arrive = () => {
         arrived++;
-        const rg = document.createElement('div'); rg.className = 'arr'; rg.style.left = mx + 'px'; rg.style.top = my + 'px'; document.body.appendChild(rg); setTimeout(() => rg.remove(), 700);
-        orb.style.opacity = Math.min(1, .35 + arrived * .17); orb.style.transform = 'scale(' + (.35 + arrived * .2) + ')';
-        fwBurst(mx, my, PAL.g, 14)
+        orb.style.opacity = Math.min(1, .72 + arrived * .07); orb.style.transform = 'scale(' + (.6 + arrived * .17) + ')'
       };
       (function step(now) {
         const t = now - t0;
@@ -4498,8 +4549,6 @@
                 if (window.confetti) confetti({ particleCount: 80, spread: 85, startVelocity: 22, gravity: .8, ticks: 150, origin: { x: (r.left + r.width / 2) / innerWidth, y: (r.top + r.height / 2) / innerHeight }, colors: ['#f3d675', '#d4af37', '#e5303c', '#fff4da', '#fff4da'], scalar: .85 });
                 const W = innerWidth, H = innerHeight, keys = ['g', 'w', 'p'];
                 [0, 420, 900].forEach((d, i) => setTimeout(() => fwBurst(W * (.2 + Math.random() * .6), H * (.12 + Math.random() * .26), PAL[keys[i]], 85), d));
-                const a = $('intro-bg-audio'), v0 = a.volume, ta = performance.now();
-                const ta2 = performance.now() + 2800; setTimeout(() => { (function fd(n) { const kk = Math.min(1, Math.max(0, (n - ta2) / 2500)); a.volume = v0 * (1 - .7 * kk); if (kk < 1) requestAnimationFrame(fd) })(performance.now()) }, 2800);
                 setTimeout(() => { seal.classList.remove('impact'); seal.style.animation = 'none'; cover.classList.remove('zoom') }, 1000);
               }
               b = t < T3 + 400 ? 1 - E.io((t - T3) / 400) : 0;
@@ -4529,17 +4578,17 @@
     }, { once: true });
     let liReady = false;
     function openLi() {
-      const li = $('li'); if (!liReady || li.classList.contains('locked') || li.classList.contains('pre') || li.classList.contains('open')) return; li.classList.add('open'); $('cover').classList.add('op');
+      const li = $('li'); if (!liReady || li.classList.contains('locked') || li.classList.contains('pre') || li.classList.contains('open')) return; li.classList.add('open'); $('cover').classList.add('op'); { const p = $('phao-audio'); p.currentTime = 0; p.volume = 1; p.play().catch(() => { }) }
       if (window.confetti) confetti({ particleCount: 110, spread: 90, origin: { y: .55 }, colors: ['#d4af37', '#f3d675', '#d11a2c', '#fff4da'] });
       setTimeout(() => {
         const i = $('intro-bg-audio'); i.pause(); i.currentTime = 0;
-        { const m = $('custom-bg-audio'), p = $('phao-audio'); m.volume = .75; m.currentTime = 0; m.play().catch(() => { }); p.currentTime = 0; p.volume = 1; p.play().catch(() => { }) }
+        { const m = $('custom-bg-audio'); m.volume = .3; m.currentTime = 0; m.play().catch(() => { }); const t1 = performance.now(); (function up(n) { const k = Math.min(1, (n - t1) / 2200); m.volume = .3 + .32 * k; if (k < 1) requestAnimationFrame(up) })(t1) }
         $('cover').classList.add('out');
         setTimeout(() => { $('cover').classList.add('hidden'); $('scroll').scrollTop = 0; $('card').classList.add('on'); startCard() }, 650);
       }, 1500);
     }
     function closeCard() {
-      const a = $('custom-bg-audio'); a.pause(); a.currentTime = 0; { const p = $('phao-audio'); p.pause(); p.currentTime = 0 } stopAuto();
+      const a = $('custom-bg-audio'); a.pause(); a.currentTime = 0; { const p = $('phao-audio'); p.pause(); p.currentTime = 0 } stopAuto(); clearTimeout(window._revT1); clearTimeout(window._revT2); if (io) io.disconnect();
       $('card').classList.remove('on'); document.querySelectorAll('.rl').forEach(p => p.classList.remove('in'));
       const c = $('cover'); c.classList.remove('hidden'); void c.offsetWidth; c.classList.remove('out', 'op'); $('li').classList.remove('open');
     }
@@ -4547,38 +4596,45 @@
     let io; function watchReveal() {
       if (io) io.disconnect();
       io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('in') }), { root: $('scroll'), threshold: .18 });
-      document.querySelectorAll('.rl').forEach(p => io.observe(p));
+      const rls = [...document.querySelectorAll('.rl')];
+      clearTimeout(window._revT1); clearTimeout(window._revT2);
+      window._revT1 = setTimeout(() => { if (rls[0]) rls[0].classList.add('in') }, 250);          /* 1) tên khách hiện trước */
+      window._revT2 = setTimeout(() => rls.slice(1).forEach(p => io.observe(p)), 1900);          /* 2) rồi mới tới nội dung bên trong */
     }
     /* tự cuộn như thiệp cũ: chạm / giữ / lăn chuột thì dừng, thả ra thì chạy tiếp */
-    let asRaf = 0, asPos = 0, asLast = 0, asOn = false, asHold = false, asTimer = 0;
+    let asRaf = 0, asLast = 0, asOn = false, asHold = false, asTimer = 0, asAcc = 0, asSet = -1, asUser = 0;
     const AS_SPEED = 0.034; /* px/ms ≈ 34px mỗi giây */
     function setBadge(v) { }
     function startAuto() {
-      stopAuto(); const sc = $('scroll'); asPos = sc.scrollTop; asLast = 0; asOn = true; setBadge(true);
+      stopAuto(); const sc = $('scroll'); asLast = 0; asAcc = 0; asSet = sc.scrollTop; asOn = true; setBadge(true);
       const step = t => {
         if (!asOn) return;
-        if (!asLast) asLast = t; const dt = Math.min(t - asLast, 60); asLast = t;
-        if (!asHold) {
-          asPos += dt * AS_SPEED; sc.scrollTop = asPos;
+        if (!asLast) asLast = t; const dt = Math.min(t - asLast, 50); asLast = t;
+        /* nếu vị trí bị đổi bởi tay / quán tính (không phải do mình) -> nhường hẳn cho người dùng */
+        if (Math.abs(sc.scrollTop - asSet) > 1.5) { asUser = t; asAcc = 0 }
+        if (!asHold && t - asUser > 600) {
+          asAcc += dt * AS_SPEED; const px = Math.floor(asAcc);
+          if (px >= 1) { asAcc -= px; sc.scrollTop += px }
           if (sc.scrollTop + sc.clientHeight >= sc.scrollHeight - 4) { asOn = false; setBadge(false); return }
         }
+        asSet = sc.scrollTop;
         asRaf = requestAnimationFrame(step);
       };
       asRaf = requestAnimationFrame(step);
     }
     function stopAuto() { asOn = false; cancelAnimationFrame(asRaf); clearTimeout(asTimer); setBadge(false) }
     function holdAuto() { asHold = true; clearTimeout(asTimer); setBadge(false) }
-    function releaseAuto(d) { clearTimeout(asTimer); asTimer = setTimeout(() => { asHold = false; const sc = $('scroll'); asPos = sc.scrollTop; asLast = 0; if (!asOn) startAuto(); else setBadge(true) }, d) }
+    function releaseAuto(d) { clearTimeout(asTimer); asTimer = setTimeout(() => { asHold = false; if (!asOn) startAuto(); else setBadge(true) }, d) }
     function startCard() {
       watchReveal();
       const sc = $('scroll');
       if (!sc._bound) {
         sc._bound = 1;
-        sc.addEventListener('touchstart', holdAuto, { passive: true }); sc.addEventListener('touchend', () => releaseAuto(700), { passive: true });
+        sc.addEventListener('touchstart', holdAuto, { passive: true }); sc.addEventListener('touchend', () => releaseAuto(900), { passive: true }); sc.addEventListener('touchcancel', () => releaseAuto(900), { passive: true });
         sc.addEventListener('mousedown', holdAuto); sc.addEventListener('mouseup', () => releaseAuto(300));
         sc.addEventListener('wheel', () => { holdAuto(); releaseAuto(900) }, { passive: true });
       }
-      asHold = false; setTimeout(startAuto, 1200);
+      asHold = false; setTimeout(startAuto, 3200);
     }
     function updateCountdown() {
       const df = Math.max(0, TARGET - Date.now()), p = n => String(n).padStart(2, '0');
